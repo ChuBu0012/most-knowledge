@@ -82,6 +82,20 @@ status: published
 | หาพิกัดวัตถุในรูปภาพ (`image` + `box`) | [[JEV-Locate-Objects-with-Box]] |
 | ค้น Syntax และ Threshold ของ `@typesafe-ai/sdk` | [[JEV-SDK-Cheatsheet]] |
 
+## Multi-Agent Modes
+
+ภาพรวมทั้งชุด: [[Multi-Agent-Modes/Multi-Agent Modes|Multi-Agent Modes Home]]
+
+| อยากทำ / รู้ | เปิด |
+|---|---|
+| เปรียบเทียบ Orchestrator, Sub-agents, Swarm และเกณฑ์การเลือกใช้ | [[Multi-Agent-Modes/Multi-Agent Modes\|Multi-Agent Modes]] |
+| คุมลำดับงานด้วยโค้ด / สคริปต์ (Fan-out & Pipeline) | [[Orchestrator]] |
+| แตกงานย่อยแบบ Parent–Child เพื่อแยก Context | [[Sub-agents]] |
+| ทำงานขนานกันผ่าน Shared Message Board (`/swarm`) | [[Swarm]] |
+| ดูตัวอย่างการทำงานจริงโปรเจกต์ URL Shortener (`swarm-test`) | [[Swarm-URL-Shortener]] |
+| ดูตัวอย่าง Use Case ของ Orchestrator (Fan-out & Pipeline) | [[Orchestrator-Use-Cases]] |
+| ดูตัวอย่าง Use Case ของ Sub-agents (Research, Review, Browser) | [[Sub-agents-Use-Cases]] |
+
 ---
 
 ## อยากรู้ว่ามันทำงานยังไง
@@ -93,3 +107,4 @@ status: published
 - Git → [[Git-Knowledge-Base/README|Git: แผนที่ความรู้]] · [[Git-Learning-Roadmap]]
 - Animation → [[00 - Code-Generated Animation]]
 - JEV → [[JEV/README|JEV: แผนที่ความรู้]] · [[00 - JEV System One Overview]]
+- Multi-Agent → [[Multi-Agent-Modes/Multi-Agent Modes|Multi-Agent: แผนที่ความรู้]]

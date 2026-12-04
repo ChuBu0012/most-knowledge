@@ -38,4 +38,6 @@ status: published
 
 ## Case Study จากโปรเจกต์จริง
 
-- [[Swarm-URL-Shortener]] — ตัวอย่างการใช้ `/swarm` สร้างโปรเจกต์ URL Shortener + Click Analytics (`swarm-test`) พร้อม Sequence Diagram
+- [[Orchestrator-Use-Cases]] — ตัวอย่างการใช้ **Orchestrator** (Fan-out 50 ไฟล์ & Staged PR Pipeline)
+- [[Sub-agents-Use-Cases]] — ตัวอย่างการใช้ **Sub-agents** (Research + Security Review + Browser Verification)
+- [[Swarm-URL-Shortener]] — ตัวอย่างการใช้ **Swarm** (`/swarm`) สร้างโปรเจกต์ URL Shortener + Click Analytics (`swarm-test`) พร้อม Sequence Diagram
