@@ -68,6 +68,20 @@ status: published
 | ตรวจงาน + เรนเดอร์ | [[Anim-Check-and-Render]] |
 | วิดีโอมีปัญหา | [[Anim-Fix-Common-Problems]] |
 
+## JEV (System One Model)
+
+ภาพรวมทั้งชุด: [[JEV/README|JEV Knowledge Home]]
+
+| อยากทำ | เปิด |
+|---|---|
+| ตั้งค่าโปรเจกต์, API Key และเปิด Playground | [[JEV-Setup-Project-and-Key]] |
+| คัดแยกข้อมูลและส่งต่อตาม `confidence` | [[JEV-Classify-and-Route-with-Confidence]] |
+| สร้างด่านตรวจคำสั่ง AI Agent (`Allow / Confirm / Block`) | [[JEV-Build-Agent-Guardrail]] |
+| ทำ Browser Automation ด้วย Playwright + JEV | [[JEV-Browser-Pilot-with-Playwright]] |
+| สร้าง Pipeline คัดกรองและให้คะแนนหลายมิติ | [[JEV-Composite-Scoring-Pipeline]] |
+| หาพิกัดวัตถุในรูปภาพ (`image` + `box`) | [[JEV-Locate-Objects-with-Box]] |
+| ค้น Syntax และ Threshold ของ `@typesafe-ai/sdk` | [[JEV-SDK-Cheatsheet]] |
+
 ---
 
 ## อยากรู้ว่ามันทำงานยังไง
@@ -78,3 +92,4 @@ status: published
 - SSH → [[SSH-Knowledge-Base/README|SSH: แผนที่ความรู้]]
 - Git → [[Git-Knowledge-Base/README|Git: แผนที่ความรู้]] · [[Git-Learning-Roadmap]]
 - Animation → [[00 - Code-Generated Animation]]
+- JEV → [[JEV/README|JEV: แผนที่ความรู้]] · [[00 - JEV System One Overview]]
