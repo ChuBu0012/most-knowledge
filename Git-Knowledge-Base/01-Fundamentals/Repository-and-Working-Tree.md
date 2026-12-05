@@ -95,6 +95,6 @@ git clone https://github.com/example/repo.git
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Architecture]] — สถาปัตยกรรม 3 พื้นที่ทำงาน
-- [[Git-Configuration]] — การตั้งค่าคอนฟิกของระบบและ Repository
-- [[Git-Basic-Workflow]] — วงจรชีวิตการทำงานพื้นฐาน\n
+- [[Git-Architecture]]: สถาปัตยกรรม 3 พื้นที่ทำงาน
+- [[Git-Configuration]]: การตั้งค่าคอนฟิกของระบบและ Repository
+- [[Git-Basic-Workflow]]: วงจรชีวิตการทำงานพื้นฐาน\n

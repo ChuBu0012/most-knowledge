@@ -50,4 +50,4 @@ chmod 600 ~/.ssh/authorized_keys
 
 ## ลึกกว่านี้
 
-- [[SSH-Knowledge-Gaps-and-Future-Labs]] — SSH Certificate ที่ไม่ต้องไล่ลบทีละ Server
+- [[SSH-Knowledge-Gaps-and-Future-Labs]]: SSH Certificate ที่ไม่ต้องไล่ลบทีละ Server

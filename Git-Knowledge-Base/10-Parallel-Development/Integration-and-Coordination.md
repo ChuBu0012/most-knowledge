@@ -58,6 +58,6 @@ flowchart TD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Parallel-Development-Concept]] — แนวคิดการพัฒนาคู่ขนาน
-- [[Conflict-Resolution-Workflow]] — ขั้นตอนการแก้ Conflict
-- [[Worktree-with-AI-Agents]] — การประยุกต์ใช้กับ AI Agents\n
+- [[Parallel-Development-Concept]]: แนวคิดการพัฒนาคู่ขนาน
+- [[Conflict-Resolution-Workflow]]: ขั้นตอนการแก้ Conflict
+- [[Worktree-with-AI-Agents]]: การประยุกต์ใช้กับ AI Agents\n

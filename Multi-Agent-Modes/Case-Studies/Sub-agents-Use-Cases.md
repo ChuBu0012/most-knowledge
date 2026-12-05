@@ -53,6 +53,6 @@ sequenceDiagram
 ---
 
 ## สรุปจุดเด่นที่ได้จาก Use Case เหล่านี้
-- **Context หลักสะอาด**: การอ่านไฟล์ 30–50 ไฟล์ของ `research` ไม่มาเปลือง context ของ Parent
+- **Context หลักสะอาด**: การอ่านไฟล์ 30 ถึง 50 ไฟล์ของ `research` ไม่มาเปลือง context ของ Parent
 - **แยกบทบาทชัด**: คนเขียนโค้ด (Parent) กับคนตรวจ (`code-review-security`, `test-verifier`) แยกขาดจากกัน ลด bias
 - **ต่อบทสนทนาเดิมได้**: ใช้ `send_message` คุยต่อกับ sub-agent ตัวเดิมได้เมื่อมีงานต่อเนื่อง

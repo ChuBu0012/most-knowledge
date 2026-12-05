@@ -67,7 +67,7 @@ sequenceDiagram
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Remote-Port-Forwarding]] — การทำ Forwarding ในทิศทางย้อนกลับ (-R)
-- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]] — การทำ Dynamic Proxy ที่ไม่ต้องระบุปลายทางล่วงหน้า (-D)
-- [[Localhost-Loopback-and-Port-Binding]] — ความเข้าใจเรื่องการ Bind Address
-- [[SSH-Command-Reference-and-Cheatsheet]] — รวมคำสั่ง Port Forwarding และแฟลก `-f`, `-N`
+- [[SSH-Remote-Port-Forwarding]]: การทำ Forwarding ในทิศทางย้อนกลับ (-R)
+- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]]: การทำ Dynamic Proxy ที่ไม่ต้องระบุปลายทางล่วงหน้า (-D)
+- [[Localhost-Loopback-and-Port-Binding]]: ความเข้าใจเรื่องการ Bind Address
+- [[SSH-Command-Reference-and-Cheatsheet]]: รวมคำสั่ง Port Forwarding และแฟลก `-f`, `-N`

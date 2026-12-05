@@ -43,4 +43,4 @@ npx hyperframes preview
 
 ## ลึกกว่านี้
 
-[[02 - HyperFrames & Rendering]] — ทำไมต้อง Deterministic, โครงสร้าง Composition
+[[02 - HyperFrames & Rendering]], ทำไมต้อง Deterministic, โครงสร้าง Composition

@@ -62,5 +62,5 @@ git push
 
 ## ลึกกว่านี้
 
-- [[Remote-Repository]] — Remote URL แบบต่างๆ
-- [[SSH-Fix-Permission-Denied-Publickey]] — ถ้า `ssh -T` ไม่ผ่าน
+- [[Remote-Repository]]: Remote URL แบบต่างๆ
+- [[SSH-Fix-Permission-Denied-Publickey]]: ถ้า `ssh -T` ไม่ผ่าน

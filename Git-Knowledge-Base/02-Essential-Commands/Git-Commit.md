@@ -96,6 +96,6 @@ git commit -am "fix: typo in button label"
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Add-and-Staging]] — การเตรียมของก่อน Commit
-- [[Git-Object-Model]] — โครงสร้างภายในของ Commit Object
-- [[Git-Reset]] — การยกเลิกหรือแก้ไขประวัติ Commit\n
+- [[Git-Add-and-Staging]]: การเตรียมของก่อน Commit
+- [[Git-Object-Model]]: โครงสร้างภายในของ Commit Object
+- [[Git-Reset]]: การยกเลิกหรือแก้ไขประวัติ Commit\n

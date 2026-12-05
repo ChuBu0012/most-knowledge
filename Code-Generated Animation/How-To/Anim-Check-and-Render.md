@@ -36,7 +36,7 @@ npx hyperframes render --quality delivery -o renders/final.mp4    # ฉบับ
 ffprobe -v error -show_entries format=duration -of csv=p=0 renders/final.mp4
 ```
 
-ความยาวต้องตรงกับ `data-duration` ของ Composition — แล้ว **เปิดดูจริงทั้งคลิป**
+ความยาวต้องตรงกับ `data-duration` ของ Composition, แล้ว **เปิดดูจริงทั้งคลิป**
 
 มีปัญหา → [[Anim-Fix-Common-Problems]]
 

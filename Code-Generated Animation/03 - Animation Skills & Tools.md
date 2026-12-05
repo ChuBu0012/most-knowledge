@@ -62,11 +62,11 @@ tags:
   ```
 
 HyperFrames มีชุด Skills ย่อยที่ระบุในเอกสาร:
-1. `/hyperframes` — วิธีเขียน HTML Composition, จัดโครงสร้าง DOM, กำหนด Timing, ใส่ Caption และทำ Transition *(แนะนำให้ Agent เรียกใช้ก่อนเริ่มงาน)*
-2. `/hyperframes-cli` — การใช้งานคำสั่ง CLI เช่น init, lint, validate, preview, render และ audio transcription
-3. `/gsap` — แนะนำวิธีเขียน GSAP Timeline ให้สอดคล้องกับระบบของ HyperFrames
-4. `/hyperframes-registry` — ค้นหาและติดตั้ง Blocks หรือ Components สำเร็จรูปจาก Registry
-5. `/website-to-hyperframes` — เทคนิคแปลงหน้าเว็บไซต์เป็น Video Composition
+1. `/hyperframes`: วิธีเขียน HTML Composition, จัดโครงสร้าง DOM, กำหนด Timing, ใส่ Caption และทำ Transition *(แนะนำให้ Agent เรียกใช้ก่อนเริ่มงาน)*
+2. `/hyperframes-cli`: การใช้งานคำสั่ง CLI เช่น init, lint, validate, preview, render และ audio transcription
+3. `/gsap`: แนะนำวิธีเขียน GSAP Timeline ให้สอดคล้องกับระบบของ HyperFrames
+4. `/hyperframes-registry`: ค้นหาและติดตั้ง Blocks หรือ Components สำเร็จรูปจาก Registry
+5. `/website-to-hyperframes`: เทคนิคแปลงหน้าเว็บไซต์เป็น Video Composition
 
 *(ศึกษารายละเอียดเชิงลึกของเอนจินได้ใน [[02 - HyperFrames & Rendering]])*
 
@@ -82,9 +82,9 @@ HyperFrames มีชุด Skills ย่อยที่ระบุในเอ
   ```
 
 ระบบของ Lemo-Opuscar มีไฟล์แนวทางสำคัญ 3 ส่วน:
-- `DIRECTOR.md` — วิธีการกำกับเนื้อเรื่อง จังหวะของภาพ การเคลื่อนไหวของกล้อง การแสดงของตัวละคร และการตรวจงาน
-- `TECHNIQUE.md` — เทคนิคการสร้างภาพทีละเฟรม การจัดการเสียงพากย์ เพลงประกอบ และการมิกซ์เสียง
-- `styles/<style>/STYLE.md` — กติกาเฉพาะตัวของแต่ละสไตล์ (มีสไตล์พร้อมใช้กว่า 66 แบบ)
+- `DIRECTOR.md`: วิธีการกำกับเนื้อเรื่อง จังหวะของภาพ การเคลื่อนไหวของกล้อง การแสดงของตัวละคร และการตรวจงาน
+- `TECHNIQUE.md`: เทคนิคการสร้างภาพทีละเฟรม การจัดการเสียงพากย์ เพลงประกอบ และการมิกซ์เสียง
+- `styles/<style>/STYLE.md`: กติกาเฉพาะตัวของแต่ละสไตล์ (มีสไตล์พร้อมใช้กว่า 66 แบบ)
 
 > [!warning] ข้อสังเกตด้านโมเดล AI
 > เอกสารของ Lemo-Opuscar ระบุว่าสไตล์ต่าง ๆ ถูกปรับแต่งมาสำหรับ **Claude Opus 5.5** เป็นหลัก หากนำไปใช้กับ Agent หรือ Model อื่น ผลลัพธ์อาจมีความคลาดเคลื่อนและต้องปรับแต่งคำสั่งเพิ่มเติม

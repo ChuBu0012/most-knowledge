@@ -149,9 +149,9 @@ sftp> exit
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Client-Configuration-and-Aliases]] — การย้ายคำสั่งยาว ๆ ไปไว้ใน `~/.ssh/config`
-- [[SSH-Local-Port-Forwarding]] — กลไกเชิงลึกของ `-L`
-- [[SSH-Remote-Port-Forwarding]] — กลไกเชิงลึกของ `-R`
-- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]] — กลไกเชิงลึกของ `-D`
-- [[SSH-SCP-File-Transfer]] — คัดลอกไฟล์แบบคำสั่งเดียว
-- [[SSH-SFTP-File-Transfer]] — จัดการไฟล์แบบ Interactive
+- [[SSH-Client-Configuration-and-Aliases]]: การย้ายคำสั่งยาว ๆ ไปไว้ใน `~/.ssh/config`
+- [[SSH-Local-Port-Forwarding]]: กลไกเชิงลึกของ `-L`
+- [[SSH-Remote-Port-Forwarding]]: กลไกเชิงลึกของ `-R`
+- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]]: กลไกเชิงลึกของ `-D`
+- [[SSH-SCP-File-Transfer]]: คัดลอกไฟล์แบบคำสั่งเดียว
+- [[SSH-SFTP-File-Transfer]]: จัดการไฟล์แบบ Interactive

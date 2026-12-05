@@ -83,6 +83,6 @@ git commit -m "chore: stop tracking .env and untracked files"
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Repository-and-Working-Tree]] — โครงสร้าง Working Tree
-- [[Git-Basic-Workflow]] — การคัดกรองไฟล์ก่อนเข้าสู่วงจรการทำงาน
-- [[Common-Mistakes]] — ข้อผิดพลาดที่พบบ่อยเกี่ยวกับการจัดการไฟล์\n
+- [[Repository-and-Working-Tree]]: โครงสร้าง Working Tree
+- [[Git-Basic-Workflow]]: การคัดกรองไฟล์ก่อนเข้าสู่วงจรการทำงาน
+- [[Common-Mistakes]]: ข้อผิดพลาดที่พบบ่อยเกี่ยวกับการจัดการไฟล์\n

@@ -1,5 +1,5 @@
 ---
-title: Code-Generated Animation — Home
+title: Code-Generated Animation: Home
 type: hub
 tags: [animation, knowledge-base, index]
 status: published
@@ -18,11 +18,11 @@ status: published
 
 ## อ่านภาพรวม
 
-1. [[00 - Code-Generated Animation]] — จุดเริ่มต้นและภาพรวม
-2. [[01 - Production Workflow]] — ลำดับการผลิต
-3. [[02 - HyperFrames & Rendering]] — timeline และ renderer
-4. [[03 - Animation Skills & Tools]] — เครื่องมือและ skills
-5. [[04 - Animation Styles]] — รูปแบบภาพ
-6. [[05 - Prompting & Quality Control]] — prompting และการตรวจคุณภาพ
+1. [[00 - Code-Generated Animation]]: จุดเริ่มต้นและภาพรวม
+2. [[01 - Production Workflow]]: ลำดับการผลิต
+3. [[02 - HyperFrames & Rendering]]: timeline และ renderer
+4. [[03 - Animation Skills & Tools]]: เครื่องมือและ skills
+5. [[04 - Animation Styles]]: รูปแบบภาพ
+6. [[05 - Prompting & Quality Control]]: prompting และการตรวจคุณภาพ
 
 กลับไป [[START-HERE]] สำหรับแผนที่รวม Vault

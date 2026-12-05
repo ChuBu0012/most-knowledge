@@ -48,5 +48,5 @@ checklist
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Pull-Request-Workflow]] — กระบวนการเปิด PR
-- [[GitHub-Merge-Strategies]] — การผสานโค้ดหลังผ่าน Review\n
+- [[Pull-Request-Workflow]]: กระบวนการเปิด PR
+- [[GitHub-Merge-Strategies]]: การผสานโค้ดหลังผ่าน Review\n

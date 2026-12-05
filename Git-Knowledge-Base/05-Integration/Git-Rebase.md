@@ -74,6 +74,6 @@ Git จะเปิด Editor ขึ้นมาให้เลือกจั�
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Merge]] — การผสานด้วย Merge
-- [[Merge-vs-Rebase]] — วิเคราะห์เปรียบเทียบแบบเจาะลึก
-- [[Merge-Conflict]] — การแก้ไข Conflict\n
+- [[Git-Merge]]: การผสานด้วย Merge
+- [[Merge-vs-Rebase]]: วิเคราะห์เปรียบเทียบแบบเจาะลึก
+- [[Merge-Conflict]]: การแก้ไข Conflict\n

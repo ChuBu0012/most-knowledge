@@ -96,5 +96,5 @@ git config --global --unset user.email
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Repository-and-Working-Tree]] — ไฟล์ `.git/config`
-- [[Git-Commit]] — การนำ Identity ไปประทับใน Commit Object\n
+- [[Repository-and-Working-Tree]]: ไฟล์ `.git/config`
+- [[Git-Commit]]: การนำ Identity ไปประทับใน Commit Object\n

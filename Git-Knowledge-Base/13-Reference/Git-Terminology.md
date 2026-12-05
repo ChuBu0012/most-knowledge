@@ -43,5 +43,5 @@ status: published
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Command-Cheatsheet]] — รวมคำสั่งลัด
-- [[Common-Mistakes]] — ข้อผิดพลาดที่พบบ่อย\n
+- [[Git-Command-Cheatsheet]]: รวมคำสั่งลัด
+- [[Common-Mistakes]]: ข้อผิดพลาดที่พบบ่อย\n

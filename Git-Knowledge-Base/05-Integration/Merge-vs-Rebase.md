@@ -56,6 +56,6 @@ flowchart TD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Merge]] — รายละเอียดกลไก Merge
-- [[Git-Rebase]] — รายละเอียดกลไก Rebase
-- [[GitHub-Merge-Strategies]] — กลยุทธ์การ Merge บน GitHub (Squash vs Rebase)\n
+- [[Git-Merge]]: รายละเอียดกลไก Merge
+- [[Git-Rebase]]: รายละเอียดกลไก Rebase
+- [[GitHub-Merge-Strategies]]: กลยุทธ์การ Merge บน GitHub (Squash vs Rebase)\n

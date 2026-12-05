@@ -61,6 +61,6 @@ graph TD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Parallel-Development-Concept]] — พื้นฐานการพัฒนาคู่ขนาน
-- [[Integration-and-Coordination]] — การลดความเสี่ยงในการประสานโค้ด
-- [[Worktree-with-AI-Agents]] — การประยุกต์ใช้กิ่งกับ AI Agents\n
+- [[Parallel-Development-Concept]]: พื้นฐานการพัฒนาคู่ขนาน
+- [[Integration-and-Coordination]]: การลดความเสี่ยงในการประสานโค้ด
+- [[Worktree-with-AI-Agents]]: การประยุกต์ใช้กิ่งกับ AI Agents\n

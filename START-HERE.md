@@ -90,7 +90,7 @@ status: published
 |---|---|
 | เปรียบเทียบ Orchestrator, Sub-agents, Swarm และเกณฑ์การเลือกใช้ | [[Multi-Agent-Modes/Multi-Agent Modes\|Multi-Agent Modes]] |
 | คุมลำดับงานด้วยโค้ด / สคริปต์ (Fan-out & Pipeline) | [[Orchestrator]] |
-| แตกงานย่อยแบบ Parent–Child เพื่อแยก Context | [[Sub-agents]] |
+| แตกงานย่อยแบบ Parent/Child เพื่อแยก Context | [[Sub-agents]] |
 | ทำงานขนานกันผ่าน Shared Message Board (`/swarm`) | [[Swarm]] |
 | ทีม Autonomous End-to-End พร้อม Interview & Gate (`/teamwork`) | [[Teamwork]] |
 | โหมดคิดเชิงลึก & ตรวจเข้มสำหรับ Coder / Investigator (`/boost`) | [[Boost]] |
@@ -98,6 +98,29 @@ status: published
 | ดูตัวอย่างการทำงานจริง `/teamwork` โปรเจกต์ URL Shortener | [[Teamwork-URL-Shortener]] |
 | ดูตัวอย่าง Use Case ของ Orchestrator (Fan-out & Pipeline) | [[Orchestrator-Use-Cases]] |
 | ดูตัวอย่าง Use Case ของ Sub-agents (Research, Review, Browser) | [[Sub-agents-Use-Cases]] |
+
+## Agent Hooks
+
+ภาพรวมทั้งชุด: [[Agent-Hooks/Agent Hooks|Agent Hooks Home]]
+
+| อยากทำ / รู้ | เปิด |
+|---|---|
+| เข้าใจ Concept กลางของ Agent Hooks (คืออะไร, ปัญหาก่อนใช้, 4 Use Cases) | [[Agent-Hooks/Agent Hooks\|Agent Hooks]] |
+| เปรียบเทียบ Hooks ของ Claude Code / Agent SDK | [[Claude-Agent-Hooks]] |
+| เปรียบเทียบ Hooks ของ Codex (OpenAI) | [[Codex-Agent-Hooks]] |
+| เปรียบเทียบ Hooks ของ Antigravity (Google) | [[Antigravity-Agent-Hooks]] |
+| สร้าง Hook บล็อกคำสั่งอันตราย (`rm -rf`) ข้ามค่าย | [[Hook-Block-Dangerous-Commands]] |
+
+## Agent Skills
+
+ภาพรวมทั้งชุด: [[Agent-Skills/Agent Skills|Agent Skills Home]]
+
+| อยากทำ / รู้ | เปิด |
+|---|---|
+| เข้าใจ Concept กลางของ Agent Skills (Progressive Disclosure, โครงสร้าง, Discovery) | [[Agent-Skills/Agent Skills\|Agent Skills]] |
+| ดูสเปก `SKILL.md` Frontmatter และกลไกการทำงานฝั่ง Client | [[SKILL-Specification]] |
+| หลักการเขียน Skill, การปรับ `description` และวิธีทำ Eval วัดผล | [[Skill-Authoring-and-Evaluation]] |
+| สร้างและตรวจสอบ Agent Skill (`SKILL.md`) ใหม่ | [[Skill-Create-and-Validate]] |
 
 ---
 

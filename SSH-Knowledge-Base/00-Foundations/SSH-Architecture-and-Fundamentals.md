@@ -94,7 +94,7 @@ flowchart TD
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Handshake-and-Authentication-Anatomy]] — เจาะลึกลำดับ Handshake และ State Machine
-- [[Asymmetric-Cryptography-and-Key-Generation]] — หลักการทางคณิตศาสตร์ของ Key Pair
-- [[SSH-Client-Configuration-and-Aliases]] — การตั้งค่า `~/.ssh/config` เพื่อเชื่อมต่อแบบไร้รหัสผ่าน
-- [[Foundational-Networking-and-Sockets]] — โครงสร้างพื้นฐานระดับ TCP และ Socket Sockets
+- [[SSH-Handshake-and-Authentication-Anatomy]]: เจาะลึกลำดับ Handshake และ State Machine
+- [[Asymmetric-Cryptography-and-Key-Generation]]: หลักการทางคณิตศาสตร์ของ Key Pair
+- [[SSH-Client-Configuration-and-Aliases]]: การตั้งค่า `~/.ssh/config` เพื่อเชื่อมต่อแบบไร้รหัสผ่าน
+- [[Foundational-Networking-and-Sockets]]: โครงสร้างพื้นฐานระดับ TCP และ Socket Sockets

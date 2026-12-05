@@ -94,7 +94,7 @@ $$\text{HEAD} \xrightarrow{\text{มักจะชี้ไปที่}} \text
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Object-Model]] — โครงสร้างของ Commit และ Tree
-- [[Branch-Concept]] — แนวคิดเชิงลึกเรื่องกิ่งก้านสาขา
-- [[Detached-HEAD]] — ปัญหา Detached HEAD และแนวทางป้องกัน
-- [[Git-Reflog]] — การตามรอยประวัติการเคลื่อนที่ของ HEAD\n
+- [[Git-Object-Model]]: โครงสร้างของ Commit และ Tree
+- [[Branch-Concept]]: แนวคิดเชิงลึกเรื่องกิ่งก้านสาขา
+- [[Detached-HEAD]]: ปัญหา Detached HEAD และแนวทางป้องกัน
+- [[Git-Reflog]]: การตามรอยประวัติการเคลื่อนที่ของ HEAD\n

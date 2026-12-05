@@ -65,6 +65,6 @@ git reset --hard HEAD@{1}
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Reset]] — คำสั่ง Reset
-- [[Detached-HEAD]] — การกู้คืน Commit จาก Detached HEAD
-- [[Undo-Command-Comparison]] — สรุปตารางเปรียบเทียบคำสั่ง\n
+- [[Git-Reset]]: คำสั่ง Reset
+- [[Detached-HEAD]]: การกู้คืน Commit จาก Detached HEAD
+- [[Undo-Command-Comparison]]: สรุปตารางเปรียบเทียบคำสั่ง\n

@@ -49,4 +49,4 @@ ssh chubu@192.168.64.8
 
 ## ลึกกว่านี้
 
-- [[SSH-Handshake-and-Authentication-Anatomy]] — Host Auth (`known_hosts`) ต่างจาก User Auth (`authorized_keys`) อย่างไร
+- [[SSH-Handshake-and-Authentication-Anatomy]]: Host Auth (`known_hosts`) ต่างจาก User Auth (`authorized_keys`) อย่างไร

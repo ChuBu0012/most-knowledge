@@ -26,7 +26,7 @@ status: published
 
 ---
 
-## 2. เจาะลึก `git fetch` — สายลับสำรวจสถานการณ์
+## 2. เจาะลึก `git fetch`: สายลับสำรวจสถานการณ์
 
 - **คำสั่งคืออะไร:** การดาวน์โหลด Commit Objects, Tags, และ References ทั้งหมดจาก Remote ลงมาเก็บไว้ในฐานข้อมูล `.git` ของเครื่องคุณ
 - **สิ่งที่เปลี่ยน:** Pointer ของ **Remote-tracking Branches** (เช่น `origin/main`) จะถูกปรับปรุงให้ตรงกับเซิร์ฟเวอร์
@@ -43,7 +43,7 @@ git log HEAD..origin/main --oneline
 
 ---
 
-## 3. เจาะลึก `git pull` — ดึงและรวมร่างทันที
+## 3. เจาะลึก `git pull`: ดึงและรวมร่างทันที
 
 `git pull` คือชอร์ตคัตที่ทำงานสองขั้นต่อกัน:
 $$\text{git pull} = \text{git fetch} + \text{git merge (หรือ git rebase)}$$
@@ -62,7 +62,7 @@ git pull --rebase origin main
 
 ---
 
-## 4. เจาะลึก `git push` — ตีพิมพ์ผลงานสู่สากล
+## 4. เจาะลึก `git push`: ตีพิมพ์ผลงานสู่สากล
 
 - **คำสั่งคืออะไร:** การส่งออบเจกต์ Commit ที่เราทำไว้ใน Local ขึ้นไปยังเซิร์ฟเวอร์ และเลื่อน Pointer ของ Branch บนเซิร์ฟเวอร์ให้มาชี้ที่เดียวกับเรา
 ```bash
@@ -80,7 +80,7 @@ git push
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Remote-Repository]] — สถาปัตยกรรมรีโมต
-- [[Upstream-and-Tracking-Branch]] — ความสัมพันธ์ของ Tracking Branch
-- [[Git-Merge]] — การรวมโค้ด
-- [[Git-Rebase]] — การเรียงประวัติใหม่\n
+- [[Remote-Repository]]: สถาปัตยกรรมรีโมต
+- [[Upstream-and-Tracking-Branch]]: ความสัมพันธ์ของ Tracking Branch
+- [[Git-Merge]]: การรวมโค้ด
+- [[Git-Rebase]]: การเรียงประวัติใหม่\n

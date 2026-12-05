@@ -11,7 +11,7 @@ status: published
 
 # 00 - JEV System One Overview
 
-**Jev** คือโมเดลประเภท **System One** จาก [TypeSafe AI](https://docs.typesafe.ai/introduction) ที่สร้างขึ้นภายใต้แนวคิด **"Don't Chat. Decide."** — ออกแบบมาเพื่อเป็นตัวตัดสินใจความเร็วสูงในระบบ Automation (Machine-to-Machine) ไม่ใช่แชตบอทสำหรับเขียนบทความหรือสร้างโค้ด
+**Jev** คือโมเดลประเภท **System One** จาก [TypeSafe AI](https://docs.typesafe.ai/introduction) ที่สร้างขึ้นภายใต้แนวคิด **"Don't Chat. Decide."**, ออกแบบมาเพื่อเป็นตัวตัดสินใจความเร็วสูงในระบบ Automation (Machine-to-Machine) ไม่ใช่แชตบอทสำหรับเขียนบทความหรือสร้างโค้ด
 
 ## 1. ทำไม LLM ทั่วไปถึงฝืดในงาน Automation?
 
@@ -26,7 +26,7 @@ status: published
 
 - **RLCD (Reinforcement Learning for Calibrated Decisions):** แทนที่จะฝึกแบบ RLHF เพื่อเอาใจมนุษย์ในการสนทนา Jev ถูกฝึกให้ค่าความน่าจะเป็น (`probabilities`) และ `confidence` สะท้อนความแน่นอนจริง เพื่อนำไปตั้ง threshold ในโค้ดได้อย่างปลอดภัย
 - **System 1 vs System 2:** System 1 คือการตัดสินใจแบบฉับพลัน (Gut-check) สำหรับงานซ้ำ ๆ ปริมาณมาก ส่วน System 2 คือ LLM ทั่วไปที่เก็บไว้ใช้เฉพาะงานที่ต้องการการคิดวิเคราะห์ซับซ้อน
-- **Jevons Paradox:** ที่มาของชื่อ "Jev" — เมื่อต้นทุนการตัดสินใจด้วย AI ถูกลงและเร็วขึ้น นักพัฒนาจะนำ AI ไปใส่ในทุก `if` statement ของซอฟต์แวร์
+- **Jevons Paradox:** ที่มาของชื่อ "Jev": เมื่อต้นทุนการตัดสินใจด้วย AI ถูกลงและเร็วขึ้น นักพัฒนาจะนำ AI ไปใส่ในทุก `if` statement ของซอฟต์แวร์
 
 ## 3. โครงสร้างราคา
 

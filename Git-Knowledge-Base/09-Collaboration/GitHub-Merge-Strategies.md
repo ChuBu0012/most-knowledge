@@ -60,6 +60,6 @@ graph TD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Pull-Request-Workflow]] — กระบวนการ PR
-- [[Git-Merge]] — ทฤษฎี Merge
-- [[Git-Rebase]] — ทฤษฎี Rebase\n
+- [[Pull-Request-Workflow]]: กระบวนการ PR
+- [[Git-Merge]]: ทฤษฎี Merge
+- [[Git-Rebase]]: ทฤษฎี Rebase\n

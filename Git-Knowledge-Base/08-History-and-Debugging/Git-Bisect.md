@@ -78,5 +78,5 @@ Git จะวนรัน Binary Search, Checkout แต่ละจุด, ร�
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Log]] — การสืบค้นประวัติ
-- [[Git-Show-and-Blame]] — การตรวจสอบรายละเอียดของ Commit\n
+- [[Git-Log]]: การสืบค้นประวัติ
+- [[Git-Show-and-Blame]]: การตรวจสอบรายละเอียดของ Commit\n

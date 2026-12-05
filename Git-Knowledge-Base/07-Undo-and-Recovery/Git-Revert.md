@@ -62,5 +62,5 @@ git revert -m 1 <merge-commit-hash>
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Reset]] — การถอยหลังประวัติ
-- [[Undo-Command-Comparison]] — เปรียบเทียบ Reset vs Revert\n
+- [[Git-Reset]]: การถอยหลังประวัติ
+- [[Undo-Command-Comparison]]: เปรียบเทียบ Reset vs Revert\n

@@ -33,8 +33,8 @@ hostnamectl       # ชื่อ + OS + kernel + arch + virtualization (systemd)
 ```
 
 ชื่อเครื่องเก็บ 2 ที่บน Linux:
-- `/etc/hostname` — ชื่อที่ใช้ตอน boot
-- `/etc/hosts` — แปลงชื่อเป็น IP ในเครื่อง (Ubuntu มีบรรทัด `127.0.1.1 <ชื่อเครื่อง>`) ถ้าไม่ตรงกัน `sudo` จะช้าและขึ้น `unable to resolve host`
+- `/etc/hostname`: ชื่อที่ใช้ตอน boot
+- `/etc/hosts`: แปลงชื่อเป็น IP ในเครื่อง (Ubuntu มีบรรทัด `127.0.1.1 <ชื่อเครื่อง>`) ถ้าไม่ตรงกัน `sudo` จะช้าและขึ้น `unable to resolve host`
 
 เปลี่ยนชื่อ → [[Linux-Change-Hostname]]
 

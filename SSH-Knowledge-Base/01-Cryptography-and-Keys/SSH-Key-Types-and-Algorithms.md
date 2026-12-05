@@ -20,7 +20,7 @@ OpenSSH รองรับอัลกอริทึมสำหรับสร
 | Algorithm | Key Size (bits) | Security Level (Symmetric Bits) | ความเร็วในการคำนวณ | ช่องโหว่ / ข้อจำกัดสำคัญ | คำแนะนำการใช้งาน |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **ED25519** | **256 bits** | **~128 bits** | **เร็วที่สุด (O(1))** | ต้องใช้ OpenSSH 6.5+ (ปี 2014 เป็นต้นไป) | **Default Recommendation (แนะนำสูงสุด)** |
-| **RSA** | 3072–4096 bits | 128–140 bits | ช้า, ใช้ CPU สูง | หากใช้ SHA-1 (`ssh-rsa`) จะถูกแบนใน OpenSSH 8.8+ | **Fallback Only (เฉพาะต่อกับระบบโบราณ)** |
+| **RSA** | 3072 ถึง 4096 bits | 128 ถึง 140 bits | ช้า, ใช้ CPU สูง | หากใช้ SHA-1 (`ssh-rsa`) จะถูกแบนใน OpenSSH 8.8+ | **Fallback Only (เฉพาะต่อกับระบบโบราณ)** |
 | **ECDSA** | 256 / 384 / 521 bits | 128 / 192 / 256 bits | เร็วปานกลาง | พึ่งพา Hardware RNG สูงมาก หากสุ่มค่าซ้ำ Private Key หลุดทันที | **ไม่แนะนำ (เลี่ยงได้ควรเลี่ยง)** |
 | **DSA** | 1024 bits | < 80 bits | ช้า | ขนาดกุญแจจำกัดที่ 1024 บิต สามารถถอดรหัสได้แล้ว | **Deprecated / ห้ามใช้เด็ดขาด** |
 
@@ -64,7 +64,7 @@ ssh-keygen -t ed25519-sk -O resident -C "yubikey-primary"
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[Asymmetric-Cryptography-and-Key-Generation]] — หลักการทำงานของ Asymmetric Keys
-- [[SSH-Passphrase-and-Key-Protection]] — การป้องกันคีย์บนดิสก์ด้วย Passphrase
-- [[SSH-Command-Reference-and-Cheatsheet]] — ตัวเลือกคำสั่ง `ssh-keygen` ในทางปฏิบัติ
-- [[SSH-Knowledge-Gaps-and-Future-Labs]] — รายการการทดลองที่รอการยืนยันเกี่ยวกับ Hardware Keys
+- [[Asymmetric-Cryptography-and-Key-Generation]]: หลักการทำงานของ Asymmetric Keys
+- [[SSH-Passphrase-and-Key-Protection]]: การป้องกันคีย์บนดิสก์ด้วย Passphrase
+- [[SSH-Command-Reference-and-Cheatsheet]]: ตัวเลือกคำสั่ง `ssh-keygen` ในทางปฏิบัติ
+- [[SSH-Knowledge-Gaps-and-Future-Labs]]: รายการการทดลองที่รอการยืนยันเกี่ยวกับ Hardware Keys

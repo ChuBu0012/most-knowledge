@@ -72,7 +72,7 @@ git reset --hard HEAD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Restore]] — การคืนค่าไฟล์เฉพาะจุด
-- [[Git-Revert]] — การย้อนประวัติศาสตร์อย่างปลอดภัย
-- [[Git-Reflog]] — การกู้คืน Commit ที่หลุดหายจากการ Reset
-- [[Undo-Command-Comparison]] — ตารางสรุปภาพรวม\n
+- [[Git-Restore]]: การคืนค่าไฟล์เฉพาะจุด
+- [[Git-Revert]]: การย้อนประวัติศาสตร์อย่างปลอดภัย
+- [[Git-Reflog]]: การกู้คืน Commit ที่หลุดหายจากการ Reset
+- [[Undo-Command-Comparison]]: ตารางสรุปภาพรวม\n

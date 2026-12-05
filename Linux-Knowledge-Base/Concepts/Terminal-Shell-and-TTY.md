@@ -46,9 +46,9 @@ cat /etc/shells  # shell ที่ติดตั้งและใช้เป�
 chsh -s /bin/zsh # เปลี่ยน shell เริ่มต้น (มีผลเมื่อ login ใหม่)
 ```
 
-> `$SHELL` ไม่เปลี่ยนตามเมื่อพิมพ์ `bash` ซ้อนใน zsh — ใช้ `ps -p $$` ถ้าอยากรู้ว่าตอนนี้อยู่ใน shell ไหน
+> `$SHELL` ไม่เปลี่ยนตามเมื่อพิมพ์ `bash` ซ้อนใน zsh, ใช้ `ps -p $$` ถ้าอยากรู้ว่าตอนนี้อยู่ใน shell ไหน
 
 ## ต่อไป
 
-- [[Shell-Types-Login-Interactive]] — Shell 4 แบบ และทำไม alias ใช้ไม่ได้ใน script
-- [[Shell-Startup-Files]] — `.bashrc` `.bash_profile` `.profile` โหลดตอนไหน
+- [[Shell-Types-Login-Interactive]]: Shell 4 แบบ และทำไม alias ใช้ไม่ได้ใน script
+- [[Shell-Startup-Files]]: `.bashrc` `.bash_profile` `.profile` โหลดตอนไหน

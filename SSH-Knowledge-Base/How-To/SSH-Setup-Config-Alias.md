@@ -69,4 +69,4 @@ ssh -G lab | grep -Ei "^(hostname|user|port|identityfile) "
 
 ## ลึกกว่านี้
 
-- [[SSH-Client-Configuration-and-Aliases]] — ลำดับการ match และ option อื่นๆ (`ProxyJump`)
+- [[SSH-Client-Configuration-and-Aliases]]: ลำดับการ match และ option อื่นๆ (`ProxyJump`)

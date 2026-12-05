@@ -9,7 +9,7 @@ status: published
 
 > กลับไปหน้าหลัก: [[Multi-Agent Modes]]
 
-**Sub-agents** คือรูปแบบ **Parent–Child Delegation** ที่ Agent หลัก (Parent) เรียก Agent เฉพาะทางขึ้นมาช่วยทำงานย่อยใน conversation แยก เพื่อไม่ให้ context หลักรกหรือเต็มเร็ว
+**Sub-agents** คือรูปแบบ **Parent/Child Delegation** ที่ Agent หลัก (Parent) เรียก Agent เฉพาะทางขึ้นมาช่วยทำงานย่อยใน conversation แยก เพื่อไม่ให้ context หลักรกหรือเต็มเร็ว
 
 ---
 

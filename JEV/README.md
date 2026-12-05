@@ -1,5 +1,5 @@
 ---
-title: JEV (System One Model) — Home
+title: JEV (System One Model): Home
 type: hub
 tags: [jev, typesafe-ai, knowledge-base, index]
 status: published
@@ -21,9 +21,9 @@ status: published
 
 ## ลึกกว่านี้ (Concepts)
 
-1. [[00 - JEV System One Overview]] — ทำไม LLM ทั่วไปถึงฝืด, System 1 vs System 2, RLCD, Jevons Paradox และราคา
-2. [[01 - Four Primitives]] — เจาะลึก `choice`, `score` (0-indexed), `noul`, `box` และ Parallel Evaluation
-3. [[02 - Confidence and Policy Gates]] — `confidence` vs `probabilities[option]`, Thresholds และ Safety Waterfall
-4. [[03 - Production Patterns]] — Speculative Fan-out, Screen with Noul, Companion Noul และ Composite Scoring
+1. [[00 - JEV System One Overview]]: ทำไม LLM ทั่วไปถึงฝืด, System 1 vs System 2, RLCD, Jevons Paradox และราคา
+2. [[01 - Four Primitives]]: เจาะลึก `choice`, `score` (0-indexed), `noul`, `box` และ Parallel Evaluation
+3. [[02 - Confidence and Policy Gates]]: `confidence` vs `probabilities[option]`, Thresholds และ Safety Waterfall
+4. [[03 - Production Patterns]]: Speculative Fan-out, Screen with Noul, Companion Noul และ Composite Scoring
 
 กลับไป [[START-HERE]] สำหรับแผนที่รวม Vault

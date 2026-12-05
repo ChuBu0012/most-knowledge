@@ -96,5 +96,5 @@ sudo systemctl reload ssh
 
 ## ลึกกว่านี้
 
-- [[SSH-Install-and-Enable-Server]] — ติดตั้งและเปิด SSH Server
-- [[SSH-Knowledge-Gaps-and-Future-Labs]] — Hardening ขั้นต่อไป
+- [[SSH-Install-and-Enable-Server]]: ติดตั้งและเปิด SSH Server
+- [[SSH-Knowledge-Gaps-and-Future-Labs]]: Hardening ขั้นต่อไป

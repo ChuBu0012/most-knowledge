@@ -77,4 +77,4 @@ kill <PID>
 ## ลึกกว่านี้
 
 - [[SSH-Local-Port-Forwarding]]
-- [[Localhost-Loopback-and-Port-Binding]] — `localhost` คือเครื่องไหน
+- [[Localhost-Loopback-and-Port-Binding]]: `localhost` คือเครื่องไหน

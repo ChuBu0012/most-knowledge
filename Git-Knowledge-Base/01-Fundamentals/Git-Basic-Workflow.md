@@ -74,6 +74,6 @@ git push -u origin feature/login
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Daily-Git-Commands]] — รวมคำสั่งประจำวันพร้อมตัวอย่าง
-- [[Git-Add-and-Staging]] — กลไกการ Snapshot ใน Staging Area
-- [[Git-Commit]] — การทำ Atomic Commits\n
+- [[Daily-Git-Commands]]: รวมคำสั่งประจำวันพร้อมตัวอย่าง
+- [[Git-Add-and-Staging]]: กลไกการ Snapshot ใน Staging Area
+- [[Git-Commit]]: การทำ Atomic Commits\n

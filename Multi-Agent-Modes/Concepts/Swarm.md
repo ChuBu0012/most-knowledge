@@ -42,6 +42,6 @@ status: published
   - `inherit`: ใช้ workspace เดียวกับ Coordinator (เหมาะกับงานที่แบ่งไฟล์กันชัดเจน ไม่ทับกัน หรือ read-only/verifier)
   - `share` / `branch`: แยก working copy / clone ของ Git ให้แต่ละคน เพื่อกันไฟล์ชนกันเวลาแก้พร้อมกัน (ต้องเป็น repo ที่มี Git และต้อง merge กลับก่อนสั่ง `kill`)
 - **สัญญาณบน Board**:
-  - `@coordinator [done] <summary>` — Worker ใช้แจ้งว่างานของตัวเองเสร็จแล้ว
-  - `[done] <summary>` (ไม่มี `@`) — Coordinator ใช้ปิดโปรเจกต์เพื่อให้ `monitor` หยุดเฝ้า
-  - `@coordinator [stall]` — `monitor` ใช้เตือนเมื่อทั้งทีมค้างนิ่ง
+  - `@coordinator [done] <summary>`: Worker ใช้แจ้งว่างานของตัวเองเสร็จแล้ว
+  - `[done] <summary>` (ไม่มี `@`): Coordinator ใช้ปิดโปรเจกต์เพื่อให้ `monitor` หยุดเฝ้า
+  - `@coordinator [stall]`: `monitor` ใช้เตือนเมื่อทั้งทีมค้างนิ่ง

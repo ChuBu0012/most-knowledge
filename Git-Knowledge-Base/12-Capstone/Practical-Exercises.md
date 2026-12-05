@@ -115,5 +115,5 @@ git worktree add ../wt-feature-a -b feature-a
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[End-to-End-Git-Workflow]] — ภาพรวมเวิร์กโฟลว์ตั้งแต่ต้นจนจบ
-- [[Troubleshooting-Scenarios]] — รวมวิธีรับมือข้อผิดพลาด\n
+- [[End-to-End-Git-Workflow]]: ภาพรวมเวิร์กโฟลว์ตั้งแต่ต้นจนจบ
+- [[Troubleshooting-Scenarios]]: รวมวิธีรับมือข้อผิดพลาด\n

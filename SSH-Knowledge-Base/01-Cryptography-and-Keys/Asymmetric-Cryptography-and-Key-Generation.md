@@ -82,7 +82,7 @@ sequenceDiagram
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Key-Types-and-Algorithms]] — เปรียบเทียบ ED25519, RSA, ECDSA, และ DSA
-- [[SSH-Passphrase-and-Key-Protection]] — การเข้ารหัส Private Key at-rest ด้วย Passphrase
-- [[SSH-Agent-and-Memory-Security]] — การแคชคีย์ใน RAM เพื่อเซ็น Digital Signature โดยไม่ต้องพิมพ์รหัสซ้ำ
-- [[SSH-Handshake-and-Authentication-Anatomy]] — ถอดรหัสข้อความ `Offering public key` ใน Verbose Logs
+- [[SSH-Key-Types-and-Algorithms]]: เปรียบเทียบ ED25519, RSA, ECDSA, และ DSA
+- [[SSH-Passphrase-and-Key-Protection]]: การเข้ารหัส Private Key at-rest ด้วย Passphrase
+- [[SSH-Agent-and-Memory-Security]]: การแคชคีย์ใน RAM เพื่อเซ็น Digital Signature โดยไม่ต้องพิมพ์รหัสซ้ำ
+- [[SSH-Handshake-and-Authentication-Anatomy]]: ถอดรหัสข้อความ `Offering public key` ใน Verbose Logs

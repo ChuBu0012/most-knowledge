@@ -73,5 +73,5 @@ ssh-add -l                                       # key อยู่ใน agent
 
 ## ลึกกว่านี้
 
-- [[SSH-Key-Types-and-Algorithms]] — ทำไมเลือก `ed25519` แทน `rsa`
-- [[SSH-Passphrase-and-Key-Protection]] — ควรตั้ง Passphrase ไหม
+- [[SSH-Key-Types-and-Algorithms]]: ทำไมเลือก `ed25519` แทน `rsa`
+- [[SSH-Passphrase-and-Key-Protection]]: ควรตั้ง Passphrase ไหม

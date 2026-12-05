@@ -89,6 +89,6 @@ Host target-server
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Agent-and-Memory-Security]] — พื้นฐานการทำงานของ `ssh-agent`
-- [[SSH-Client-Configuration-and-Aliases]] — การตั้งค่า `ProxyJump` ในคอนฟิก
-- [[SSH-Command-Reference-and-Cheatsheet]] — สรุปตัวเลือกคำสั่ง `-A` เทียบกับ `-J`
+- [[SSH-Agent-and-Memory-Security]]: พื้นฐานการทำงานของ `ssh-agent`
+- [[SSH-Client-Configuration-and-Aliases]]: การตั้งค่า `ProxyJump` ในคอนฟิก
+- [[SSH-Command-Reference-and-Cheatsheet]]: สรุปตัวเลือกคำสั่ง `-A` เทียบกับ `-J`

@@ -110,7 +110,7 @@ classDiagram
 
 นำ Templates ภาษาอังกฤษเหล่านี้ไปใช้เป็น Prompt สำหรับสั่งงาน AI Coding Agent ในโปรเจกต์:
 
-### Template A: Isometric Infographic — Everyday Journey
+### Template A: Isometric Infographic: Everyday Journey
 ```text
 Create a vertical isometric infographic animation showing one commuter's
 journey from home to work and back.
@@ -131,7 +131,7 @@ The viewer should understand the journey without needing to read
 paragraphs of text. Keep one main action per beat.
 ```
 
-### Template B: Character-led Isometric — The Second Shift
+### Template B: Character-led Isometric: The Second Shift
 ```text
 Create a short character-led isometric story about a commuter who leaves
 home to go to work but must handle many small extra tasks along the way.
@@ -147,7 +147,7 @@ continuous travel, route lines or matching object positions.
 The story should feel human and observant, not like a generic city advert.
 ```
 
-### Template C: Dark Tech Keynote — Opening / Closing
+### Template C: Dark Tech Keynote: Opening / Closing
 ```text
 Create a 6-second dark editorial motion-graphic title sequence.
 Use a charcoal background, subtle grain, warm amber highlights and
@@ -160,7 +160,7 @@ Keep every label readable and avoid random floating decoration.
 End with the key line: "อีกกะที่ไม่มีใครจ่าย"
 ```
 
-### Template D: Cutaway Explainer — The Homecoming Dock
+### Template D: Cutaway Explainer: The Homecoming Dock
 ```text
 Create an isometric cutaway explainer of an apartment entrance designed
 for the moment someone arrives home.
@@ -179,7 +179,7 @@ Do not imply that the design has been implemented or proven effective;
 present it as a proposed intervention concept.
 ```
 
-### Template E: Flat Vector / Comic Beat — Small Pain Point
+### Template E: Flat Vector / Comic Beat: Small Pain Point
 ```text
 Create a short flat-vector scene about a commuter waiting for a bus.
 Show the commuter trying to make the route number visible to the driver.

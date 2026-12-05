@@ -49,6 +49,6 @@ graph TD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Branching-Strategy]] — รูปแบบการจัดสายงานในทีม
-- [[Integration-and-Coordination]] — การบริหารจุดเชื่อมต่อระหว่างงาน
-- [[Worktree-with-AI-Agents]] — การประยุกต์ใช้กับ AI Coding Agents\n
+- [[Branching-Strategy]]: รูปแบบการจัดสายงานในทีม
+- [[Integration-and-Coordination]]: การบริหารจุดเชื่อมต่อระหว่างงาน
+- [[Worktree-with-AI-Agents]]: การประยุกต์ใช้กับ AI Coding Agents\n

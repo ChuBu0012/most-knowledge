@@ -62,6 +62,6 @@ status: published
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Handshake-and-Authentication-Anatomy]] — วิเคราะห์ขั้นตอนด้วย `ssh -v`
-- [[SSH-Client-Configuration-and-Aliases]] — การตั้งค่าคอนฟิกเพื่อป้องกันปัญหาคีย์
-- [[Localhost-Loopback-and-Port-Binding]] — การวิเคราะห์สาเหตุ `Connection refused`
+- [[SSH-Handshake-and-Authentication-Anatomy]]: วิเคราะห์ขั้นตอนด้วย `ssh -v`
+- [[SSH-Client-Configuration-and-Aliases]]: การตั้งค่าคอนฟิกเพื่อป้องกันปัญหาคีย์
+- [[Localhost-Loopback-and-Port-Binding]]: การวิเคราะห์สาเหตุ `Connection refused`

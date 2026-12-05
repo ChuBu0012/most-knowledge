@@ -26,10 +26,10 @@ export X=1; bash -c 'echo $X'   # 1
 X=2 bash -c 'echo $X'           # 2      (ตั้งให้เฉพาะคำสั่งนี้คำสั่งเดียว)
 ```
 
-Environment **ไหลจากแม่ไปลูกเท่านั้น** — ลูกแก้ตัวแปรแล้วแม่ไม่เห็น
+Environment **ไหลจากแม่ไปลูกเท่านั้น**, ลูกแก้ตัวแปรแล้วแม่ไม่เห็น
 นี่คือเหตุผลที่ `./set-env.sh` ไม่มีผล แต่ `source set-env.sh` มีผล (`source` รันใน shell ปัจจุบัน ไม่เปิดลูก)
 
-และ `export` ในหน้าต่างหนึ่ง **หายเมื่อปิดหน้าต่าง** — อยากให้ถาวรต้องเขียนลงไฟล์ startup ([[Shell-Startup-Files]])
+และ `export` ในหน้าต่างหนึ่ง **หายเมื่อปิดหน้าต่าง**, อยากให้ถาวรต้องเขียนลงไฟล์ startup ([[Shell-Startup-Files]])
 
 ## PATH
 
@@ -69,4 +69,4 @@ echo "$PATH" | tr ':' '\n'
 ## ต่อไป
 
 - ลงมือทำ: [[Linux-Add-to-PATH]] · [[Linux-Add-Alias-and-Env-Var]]
-- [[Shell-Types-Login-Interactive]] — ทำไม PATH ใน cron/script ไม่เหมือนใน Terminal
+- [[Shell-Types-Login-Interactive]]: ทำไม PATH ใน cron/script ไม่เหมือนใน Terminal

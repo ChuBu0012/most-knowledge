@@ -43,6 +43,6 @@ status: draft
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Key-Types-and-Algorithms]] — ภาพรวมของ Hardware Keys
-- [[SSH-Agent-Forwarding-and-Security]] — ภัยคุกคามของ Agent Forwarding
-- [[SSH-Command-Reference-and-Cheatsheet]] — รวบรวมคำสั่งพื้นฐานทั้งหมด
+- [[SSH-Key-Types-and-Algorithms]]: ภาพรวมของ Hardware Keys
+- [[SSH-Agent-Forwarding-and-Security]]: ภัยคุกคามของ Agent Forwarding
+- [[SSH-Command-Reference-and-Cheatsheet]]: รวบรวมคำสั่งพื้นฐานทั้งหมด

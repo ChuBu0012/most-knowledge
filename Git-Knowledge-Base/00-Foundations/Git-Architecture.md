@@ -87,7 +87,7 @@ stateDiagram-v2
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Object-Model]] — รายละเอียดโครงสร้างภายในของ Object 4 ประเภท
-- [[Git-Add-and-Staging]] — การทำงานอย่างละเอียดของ `git add`
-- [[Git-Commit]] — กลไกการสร้าง Commit Object
-- [[Repository-and-Working-Tree]] — โครงสร้างทางกายภาพของโฟลเดอร์ `.git`\n
+- [[Git-Object-Model]]: รายละเอียดโครงสร้างภายในของ Object 4 ประเภท
+- [[Git-Add-and-Staging]]: การทำงานอย่างละเอียดของ `git add`
+- [[Git-Commit]]: กลไกการสร้าง Commit Object
+- [[Repository-and-Working-Tree]]: โครงสร้างทางกายภาพของโฟลเดอร์ `.git`\n

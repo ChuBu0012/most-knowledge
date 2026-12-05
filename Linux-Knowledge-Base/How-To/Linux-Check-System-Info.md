@@ -42,4 +42,4 @@ df -h / | awk 'NR==2{print "Disk /: "$3" used / "$2" ("$5")"}'
 
 ## ลึกกว่านี้
 
-[[System-Identity-hostname-uname]] — option ทั้งหมดของ `uname`, hostname เก็บที่ไหน
+[[System-Identity-hostname-uname]], option ทั้งหมดของ `uname`, hostname เก็บที่ไหน

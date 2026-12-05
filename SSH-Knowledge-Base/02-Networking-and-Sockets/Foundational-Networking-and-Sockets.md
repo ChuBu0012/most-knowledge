@@ -83,7 +83,7 @@ flowchart LR
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[Localhost-Loopback-and-Port-Binding]] — ความเข้าใจเรื่อง Loopback และการ Bind Port
-- [[SSH-Handshake-and-Authentication-Anatomy]] — ลำดับขั้น Handshake หลังเปิด TCP
-- [[SSH-Remote-Port-Forwarding]] — การเจาะทะลุ NAT ด้วย Reverse Tunnel
-- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]] — การส่งข้อมูลข้ามเน็ตเวิร์กด้วย SOCKS5
+- [[Localhost-Loopback-and-Port-Binding]]: ความเข้าใจเรื่อง Loopback และการ Bind Port
+- [[SSH-Handshake-and-Authentication-Anatomy]]: ลำดับขั้น Handshake หลังเปิด TCP
+- [[SSH-Remote-Port-Forwarding]]: การเจาะทะลุ NAT ด้วย Reverse Tunnel
+- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]]: การส่งข้อมูลข้ามเน็ตเวิร์กด้วย SOCKS5

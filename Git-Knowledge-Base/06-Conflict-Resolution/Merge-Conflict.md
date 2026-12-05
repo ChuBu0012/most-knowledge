@@ -95,6 +95,6 @@ git merge --continue
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Conflict-Resolution-Workflow]] — เวิร์กโฟลว์การบริหารข้อขัดแย้งในระดับทีม
-- [[Git-Merge]] — ทฤษฎี Three-way merge
-- [[Git-Rebase]] — การแก้ Conflict ระหว่าง Rebase\n
+- [[Conflict-Resolution-Workflow]]: เวิร์กโฟลว์การบริหารข้อขัดแย้งในระดับทีม
+- [[Git-Merge]]: ทฤษฎี Three-way merge
+- [[Git-Rebase]]: การแก้ Conflict ระหว่าง Rebase\n

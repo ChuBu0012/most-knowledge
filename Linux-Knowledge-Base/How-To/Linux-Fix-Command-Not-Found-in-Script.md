@@ -45,7 +45,7 @@ set -euo pipefail                         # ให้ script หยุดทั�
 ```
 
 - alias ใช้ใน script ไม่ได้ → เขียนคำสั่งเต็ม
-- อย่าพึ่งพา `.bashrc` ใน script — script ที่ดีควรรันได้แม้ไม่มี rc file
+- อย่าพึ่งพา `.bashrc` ใน script: script ที่ดีควรรันได้แม้ไม่มี rc file
 
 ## กรณี cron
 
@@ -75,4 +75,4 @@ ExecStart=/home/chubu/.local/bin/myapp
 
 ## ลึกกว่านี้
 
-[[Shell-Types-Login-Interactive]] — ทำไมแต่ละที่โหลดไฟล์ต่างกัน · [[Shell-Startup-Files]]
+[[Shell-Types-Login-Interactive]], ทำไมแต่ละที่โหลดไฟล์ต่างกัน · [[Shell-Startup-Files]]

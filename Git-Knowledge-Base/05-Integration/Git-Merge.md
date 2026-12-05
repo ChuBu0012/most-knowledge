@@ -77,6 +77,6 @@ git merge --abort
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Rebase]] — การผสานโค้ดด้วยการ Rebase
-- [[Merge-vs-Rebase]] — ตารางเปรียบเทียบข้อดีข้อเสีย
-- [[Merge-Conflict]] — การรับมือข้อขัดแย้งขณะ Merge\n
+- [[Git-Rebase]]: การผสานโค้ดด้วยการ Rebase
+- [[Merge-vs-Rebase]]: ตารางเปรียบเทียบข้อดีข้อเสีย
+- [[Merge-Conflict]]: การรับมือข้อขัดแย้งขณะ Merge\n

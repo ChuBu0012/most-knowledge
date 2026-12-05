@@ -71,5 +71,5 @@ git branch -u origin/main
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Remote-Repository]] — ภาพรวมของ Remote
-- [[Fetch-Pull-Push]] — คำสั่งซิงค์ข้อมูล\n
+- [[Remote-Repository]]: ภาพรวมของ Remote
+- [[Fetch-Pull-Push]]: คำสั่งซิงค์ข้อมูล\n

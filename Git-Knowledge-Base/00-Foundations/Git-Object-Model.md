@@ -107,6 +107,6 @@ git cat-file -p 3b18e512dba79e4c8300dd08aeb37f8e728b8dad
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Architecture]] — สถาปัตยกรรม 3 สถานะของ Git
-- [[Git-References-and-HEAD]] — การทำงานของ Pointers และ HEAD
-- [[Git-Commit]] — การสร้าง Commit และการประกอบ Tree\n
+- [[Git-Architecture]]: สถาปัตยกรรม 3 สถานะของ Git
+- [[Git-References-and-HEAD]]: การทำงานของ Pointers และ HEAD
+- [[Git-Commit]]: การสร้าง Commit และการประกอบ Tree\n

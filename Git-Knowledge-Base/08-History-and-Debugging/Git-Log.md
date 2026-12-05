@@ -65,5 +65,5 @@ git log -S "PAYMENT_API_SECRET_KEY" -p
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Show-and-Blame]] — การตรวจดูรายละเอียดของ Commit
-- [[Git-Bisect]] — การใช้ Binary Search หา Commit ต้นตอบั๊ก\n
+- [[Git-Show-and-Blame]]: การตรวจดูรายละเอียดของ Commit
+- [[Git-Bisect]]: การใช้ Binary Search หา Commit ต้นตอบั๊ก\n

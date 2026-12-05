@@ -100,6 +100,6 @@ status: in-progress
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Reflog]] — การกู้คืนด้วยกล่องดำ
-- [[Undo-Command-Comparison]] — สรุปคำสั่ง Undo ทั้งหมด
-- [[Gitignore]] — การป้องกันไฟล์หลุดเข้า Git\n
+- [[Git-Reflog]]: การกู้คืนด้วยกล่องดำ
+- [[Undo-Command-Comparison]]: สรุปคำสั่ง Undo ทั้งหมด
+- [[Gitignore]]: การป้องกันไฟล์หลุดเข้า Git\n

@@ -80,6 +80,6 @@ git branch recovery-branch e4d2a1
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-References-and-HEAD]] — กลไกของ Symbolic References
-- [[Git-Reflog]] — เครื่องมือกู้ชีพประวัติศาสตร์
-- [[Branch-Commands]] — คำสั่งสลับและสร้าง Branch\n
+- [[Git-References-and-HEAD]]: กลไกของ Symbolic References
+- [[Git-Reflog]]: เครื่องมือกู้ชีพประวัติศาสตร์
+- [[Branch-Commands]]: คำสั่งสลับและสร้าง Branch\n

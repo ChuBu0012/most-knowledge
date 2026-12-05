@@ -20,11 +20,11 @@ flowchart LR
     E["hostname / uname"]
 ```
 
-1. [[Terminal-Shell-and-TTY]] — Terminal, Shell, TTY คือคนละชิ้น
-2. [[Shell-Types-Login-Interactive]] — login / interactive และทำไม script ไม่เห็น alias
-3. [[Shell-Startup-Files]] — `.bashrc` `.bash_profile` `.profile` `.zshrc` โหลดตอนไหน
-4. [[Environment-Variables-and-PATH]] — `export`, PATH หาโปรแกรมยังไง
-5. [[System-Identity-hostname-uname]] — `hostname`, `uname`, `/etc/os-release`
+1. [[Terminal-Shell-and-TTY]]: Terminal, Shell, TTY คือคนละชิ้น
+2. [[Shell-Types-Login-Interactive]]: login / interactive และทำไม script ไม่เห็น alias
+3. [[Shell-Startup-Files]]: `.bashrc` `.bash_profile` `.profile` `.zshrc` โหลดตอนไหน
+4. [[Environment-Variables-and-PATH]]: `export`, PATH หาโปรแกรมยังไง
+5. [[System-Identity-hostname-uname]]: `hostname`, `uname`, `/etc/os-release`
 
 ## How-To
 
@@ -34,4 +34,4 @@ flowchart LR
 
 ## เกี่ยวข้อง
 
-- [[SSH-Knowledge-Base/README|SSH]] — ssh เข้า Linux Server
+- [[SSH-Knowledge-Base/README|SSH]]: ssh เข้า Linux Server

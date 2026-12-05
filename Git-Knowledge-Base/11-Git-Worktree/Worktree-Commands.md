@@ -76,6 +76,6 @@ git worktree prune
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Worktree-Concept]] — สถาปัตยกรรมภายในของ Worktree
-- [[Worktree-vs-Clone]] — เปรียบเทียบ Worktree กับ Clone
-- [[Worktree-with-AI-Agents]] — การประยุกต์ใช้งานร่วมกับ AI Agents\n
+- [[Worktree-Concept]]: สถาปัตยกรรมภายในของ Worktree
+- [[Worktree-vs-Clone]]: เปรียบเทียบ Worktree กับ Clone
+- [[Worktree-with-AI-Agents]]: การประยุกต์ใช้งานร่วมกับ AI Agents\n

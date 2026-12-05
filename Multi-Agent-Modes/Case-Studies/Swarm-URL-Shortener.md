@@ -29,10 +29,10 @@ status: published
 ## API Contract ที่ตกลงกันบน Board (`#5`)
 
 `backend` โพสต์ข้อตกลงกลางให้ `@frontend` และ `@tester` เห็นพร้อมกันก่อนลงมือเขียนโค้ด:
-1. `POST /api/shorten` — รับ `{ url, slug? }` คืน `201` (หรือ `400` invalid URL, `409` duplicate slug)
-2. `GET /:code` — `302` redirect ไปยังปลายทาง พร้อมบันทึก `{ timestamp, userAgent, referer }` (หรือ `404`)
-3. `GET /api/urls` — คืนรายการ URL ทั้งหมดพร้อมยอดคลิก
-4. `GET /api/stats/:code` — คืนสถิติและประวัติการคลิกของ `:code`
+1. `POST /api/shorten`: รับ `{ url, slug? }` คืน `201` (หรือ `400` invalid URL, `409` duplicate slug)
+2. `GET /:code`: `302` redirect ไปยังปลายทาง พร้อมบันทึก `{ timestamp, userAgent, referer }` (หรือ `404`)
+3. `GET /api/urls`: คืนรายการ URL ทั้งหมดพร้อมยอดคลิก
+4. `GET /api/stats/:code`: คืนสถิติและประวัติการคลิกของ `:code`
 5. Static: `GET /` เสิร์ฟ `public/index.html` และ export `createServer(store)` / `createStore(null)` เพื่อใช้เทสต์แบบ in-memory
 
 ---

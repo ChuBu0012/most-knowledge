@@ -20,7 +20,7 @@ status: published
 > [!important] ความเข้าใจที่ถูกต้องเกี่ยวกับ PR
 > - **Git CLI ตัวแม่ไม่มีคำสั่ง `git pull-request`:** PR เป็นฟีเจอร์ระดับแพลตฟอร์ม (GitHub/GitLab) ที่สร้างขึ้นมาครอบ Git อีกชั้นหนึ่ง
 > - **PR คือกระบวนการ (Process & Governance):** เป็นขั้นตอนการขออนุญาต ตรวจสอบ นิติกรรมสัญญา และสนทนาแลกเปลี่ยน
-> - **Merge Strategy คือกลไกทางเทคนิค (Technical Execution):** เมื่อ PR ได้รับการอนุมัติ (Approved) แล้ว แพลตฟอร์มจะเปิดให้เราเลือกกลยุทธ์ทางเทคนิคของ Git ว่าจะรวมโค้ดเข้าไปด้วยวิธีใด (Create Merge Commit, Squash and Merge, หรือ Rebase and Merge — ดูรายละเอียดใน [[GitHub-Merge-Strategies]])
+> - **Merge Strategy คือกลไกทางเทคนิค (Technical Execution):** เมื่อ PR ได้รับการอนุมัติ (Approved) แล้ว แพลตฟอร์มจะเปิดให้เราเลือกกลยุทธ์ทางเทคนิคของ Git ว่าจะรวมโค้ดเข้าไปด้วยวิธีใด (Create Merge Commit, Squash and Merge, หรือ Rebase and Merge, ดูรายละเอียดใน [[GitHub-Merge-Strategies]])
 
 ---
 
@@ -73,6 +73,6 @@ git push origin feature/payment-gateway
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Code-Review]] — แนวทางปฏิบัติที่ดีในการรีวิวโค้ด
-- [[GitHub-Merge-Strategies]] — เปรียบเทียบ 3 กลยุทธ์ในการกด Merge บน GitHub
-- [[Branching-Strategy]] — การวางกิ่งก้านสาขาในระดับองค์กร\n
+- [[Code-Review]]: แนวทางปฏิบัติที่ดีในการรีวิวโค้ด
+- [[GitHub-Merge-Strategies]]: เปรียบเทียบ 3 กลยุทธ์ในการกด Merge บน GitHub
+- [[Branching-Strategy]]: การวางกิ่งก้านสาขาในระดับองค์กร\n

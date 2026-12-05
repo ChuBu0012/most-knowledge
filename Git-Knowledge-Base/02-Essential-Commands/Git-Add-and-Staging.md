@@ -90,6 +90,6 @@ git reset HEAD <file>
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Architecture]] — 3 สถานะของ Git
-- [[Git-Commit]] — การนำของจาก Staging ไป Commit
-- [[Git-Restore]] — การกู้คืนและ Unstaging ไฟล์\n
+- [[Git-Architecture]]: 3 สถานะของ Git
+- [[Git-Commit]]: การนำของจาก Staging ไป Commit
+- [[Git-Restore]]: การกู้คืนและ Unstaging ไฟล์\n

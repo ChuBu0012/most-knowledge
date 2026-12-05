@@ -47,7 +47,7 @@ flowchart TD
     I -- ไม่ --> K["ไม่โหลดอะไร<br/>(ยกเว้น $BASH_ENV)"]
 ```
 
-สังเกต: login shell **ไม่อ่าน `.bashrc` เอง** — ที่ alias ใช้ได้หลัง ssh เพราะ `~/.profile` ของ Ubuntu มีโค้ดนี้อยู่:
+สังเกต: login shell **ไม่อ่าน `.bashrc` เอง**, ที่ alias ใช้ได้หลัง ssh เพราะ `~/.profile` ของ Ubuntu มีโค้ดนี้อยู่:
 
 ```bash
 if [ -n "$BASH_VERSION" ] && [ -f "$HOME/.bashrc" ]; then

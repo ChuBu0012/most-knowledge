@@ -34,7 +34,7 @@ flowchart TD
 
 ## 2. เจาะลึกคำสั่งประจำวัน
 
-### 2.1 `git status` — เรดาร์ตรวจสอบสถานการณ์
+### 2.1 `git status`: เรดาร์ตรวจสอบสถานการณ์
 - **ใช้ทำอะไร:** ตรวจสอบว่า Branch ปัจจุบันคืออะไร, มีไฟล์ใด Modified, Staged หรือ Untracked อยู่บ้าง
 - **เมื่อใดที่ควรใช้:** รันบ่อยที่สุดเท่าที่ทำได้ ทั้งก่อนแก้โค้ด, ก่อน `git add`, หลัง `git add`, และก่อน `git commit`
 ```bash
@@ -43,7 +43,7 @@ git status
 git status -s
 ```
 
-### 2.2 `git diff` — ตรวจสอบสายตาเนื้อโค้ด
+### 2.2 `git diff`: ตรวจสอบสายตาเนื้อโค้ด
 - **ใช้ทำอะไร:** เปรียบเทียบความต่างของโค้ดบรรทัดต่อบรรทัด
 ```bash
 # ดูความต่างระหว่าง Working Tree กับ Staging Area (สิ่งที่ยังไม่ได้ add)
@@ -53,7 +53,7 @@ git diff
 git diff --staged
 ```
 
-### 2.3 `git add` — คัดเลือกวัตถุดิบเข้าตะกร้า
+### 2.3 `git add`: คัดเลือกวัตถุดิบเข้าตะกร้า
 ```bash
 # เพิ่มเฉพาะไฟล์
 git add src/app.js
@@ -62,12 +62,12 @@ git add src/app.js
 git add .
 ```
 
-### 2.4 `git commit` — กดชัตเตอร์บันทึกประวัติ
+### 2.4 `git commit`: กดชัตเตอร์บันทึกประวัติ
 ```bash
 git commit -m "fix(api): handle null response in user profile"
 ```
 
-### 2.5 `git log` — ดูประวัติย้อนหลัง
+### 2.5 `git log`: ดูประวัติย้อนหลัง
 ```bash
 # แสดงแบบบรรทัดเดียวพร้อมแผนผังกิ่ง
 git log --oneline --graph --decorate -n 10
@@ -105,6 +105,6 @@ git push -u origin feature/cart-checkout
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Add-and-Staging]] — รายละเอียดกลไกการ Add
-- [[Git-Commit]] — รูปแบบ Commit Message มาตรฐาน
-- [[Git-Diff]] — เทคนิคการอ่าน Diff ขั้นสูง\n
+- [[Git-Add-and-Staging]]: รายละเอียดกลไกการ Add
+- [[Git-Commit]]: รูปแบบ Commit Message มาตรฐาน
+- [[Git-Diff]]: เทคนิคการอ่าน Diff ขั้นสูง\n

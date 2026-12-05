@@ -14,7 +14,7 @@ status: published
 
 # เพิ่ม Public Key ให้ Server
 
-ตัวอย่าง: User `chubu` · Server `192.168.64.8` · Key `~/.ssh/id_ed25519` — แทนด้วยของตัวเอง
+ตัวอย่าง: User `chubu` · Server `192.168.64.8` · Key `~/.ssh/id_ed25519`, แทนด้วยของตัวเอง
 ยังไม่มี Key (`ls ~/.ssh/*.pub` ไม่เจอ) → [[SSH-Create-Key]]
 
 ## วิธีที่ 1: คำสั่งเดียว (macOS / Linux)
@@ -29,7 +29,7 @@ ssh-copy-id -i ~/.ssh/id_ed25519.pub chubu@192.168.64.8
 
 ## วิธีที่ 2: ทำมือด้วย `nano` (ไม่มี ssh-copy-id / เข้าทาง Console)
 
-**1) Copy Public Key** — 💻 เครื่องเรา
+**1) Copy Public Key**, 💻 เครื่องเรา
 
 ```bash
 pbcopy < ~/.ssh/id_ed25519.pub     # macOS (copy ลง clipboard)
@@ -37,9 +37,9 @@ cat ~/.ssh/id_ed25519.pub          # อื่นๆ (ลากคลุมแ�
 ```
 
 ต้องได้ **บรรทัดเดียว** ขึ้นต้นด้วย `ssh-ed25519 AAAA...`
-⚠️ ใช้ไฟล์ `.pub` เท่านั้น — ถ้าเห็น `BEGIN OPENSSH PRIVATE KEY` คือเปิดผิดไฟล์ ห้ามส่ง
+⚠️ ใช้ไฟล์ `.pub` เท่านั้น, ถ้าเห็น `BEGIN OPENSSH PRIVATE KEY` คือเปิดผิดไฟล์ ห้ามส่ง
 
-**2) วางลง Server** — 🖥️ Login เป็น User ที่จะใช้ Key นี้
+**2) วางลง Server**, 🖥️ Login เป็น User ที่จะใช้ Key นี้
 
 ```bash
 mkdir -p ~/.ssh && chmod 700 ~/.ssh
@@ -53,7 +53,7 @@ nano ~/.ssh/authorized_keys
 chmod 600 ~/.ssh/authorized_keys
 ```
 
-**ถ้า Login เป็น root แต่จะใส่ให้ User อื่น** — ทำแบบเดียวกันที่ `/home/chubu/.ssh/` แล้วปิดท้ายด้วย
+**ถ้า Login เป็น root แต่จะใส่ให้ User อื่น**, ทำแบบเดียวกันที่ `/home/chubu/.ssh/` แล้วปิดท้ายด้วย
 `chown -R chubu:chubu /home/chubu/.ssh` (ลืม = Permission denied)
 
 ## ตรวจ

@@ -70,7 +70,7 @@ ssh-keygen -p -f ~/.ssh/id_ed25519
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[Asymmetric-Cryptography-and-Key-Generation]] — โครงสร้างคณิตศาสตร์ของกุญแจ
-- [[SSH-Agent-and-Memory-Security]] — การใช้ Agent จดจำ Passphrase ใน RAM เพื่อไม่ต้องพิมพ์ซ้ำ
-- [[SSH-Command-Reference-and-Cheatsheet]] — ตัวอย่างคำสั่งเปลี่ยนและจัดการกุญแจ
-- [[SSH-Common-Misconceptions-and-Troubleshooting]] — ความเข้าใจผิดเกี่ยวกับ Passphrase และ Network
+- [[Asymmetric-Cryptography-and-Key-Generation]]: โครงสร้างคณิตศาสตร์ของกุญแจ
+- [[SSH-Agent-and-Memory-Security]]: การใช้ Agent จดจำ Passphrase ใน RAM เพื่อไม่ต้องพิมพ์ซ้ำ
+- [[SSH-Command-Reference-and-Cheatsheet]]: ตัวอย่างคำสั่งเปลี่ยนและจัดการกุญแจ
+- [[SSH-Common-Misconceptions-and-Troubleshooting]]: ความเข้าใจผิดเกี่ยวกับ Passphrase และ Network

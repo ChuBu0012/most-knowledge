@@ -87,6 +87,6 @@ graph LR
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Architecture]] — 3 พื้นที่การทำงานและวงจรชีวิตของข้อมูลใน Git
-- [[Git-Object-Model]] — โครงสร้าง Blob, Tree, Commit และ Tag
-- [[Repository-and-Working-Tree]] — องค์ประกอบภายในโฟลเดอร์ `.git`\n
+- [[Git-Architecture]]: 3 พื้นที่การทำงานและวงจรชีวิตของข้อมูลใน Git
+- [[Git-Object-Model]]: โครงสร้าง Blob, Tree, Commit และ Tag
+- [[Repository-and-Working-Tree]]: องค์ประกอบภายในโฟลเดอร์ `.git`\n

@@ -15,7 +15,7 @@ status: published
 
 ## 1. 1 Request · Parallel Evaluation
 
-ทุกคำถามใน `questions` เห็น `state` เดียวกันและถูกประเมิน **แยกอิสระพร้อมกันแบบขนาน** ใน `client.systemOne()` รอบเดียว จึงไม่เกิด **context-rot** แม้จะถาม 5–10 ข้อพร้อมกัน
+ทุกคำถามใน `questions` เห็น `state` เดียวกันและถูกประเมิน **แยกอิสระพร้อมกันแบบขนาน** ใน `client.systemOne()` รอบเดียว จึงไม่เกิด **context-rot** แม้จะถาม 5 ถึง 10 ข้อพร้อมกัน
 
 ## 2. รายละเอียดทั้ง 4 Primitives
 

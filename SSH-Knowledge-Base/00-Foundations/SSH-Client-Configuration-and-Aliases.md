@@ -68,7 +68,7 @@ Host chubu
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Architecture-and-Fundamentals]] — พื้นฐานการทำงานของ Client และ Daemon
-- [[SSH-Passphrase-and-Key-Protection]] — การจัดการไฟล์กุญแจที่ระบุใน IdentityFile
-- [[SSH-Agent-and-Memory-Security]] — การทำงานร่วมกับ `AddKeysToAgent` และ `UseKeychain`
-- [[SSH-Common-Misconceptions-and-Troubleshooting]] — แนวทางแก้ปัญหา Permission Denied
+- [[SSH-Architecture-and-Fundamentals]]: พื้นฐานการทำงานของ Client และ Daemon
+- [[SSH-Passphrase-and-Key-Protection]]: การจัดการไฟล์กุญแจที่ระบุใน IdentityFile
+- [[SSH-Agent-and-Memory-Security]]: การทำงานร่วมกับ `AddKeysToAgent` และ `UseKeychain`
+- [[SSH-Common-Misconceptions-and-Troubleshooting]]: แนวทางแก้ปัญหา Permission Denied

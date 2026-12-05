@@ -116,7 +116,7 @@ git worktree prune
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Worktree-Concept]] — สถาปัตยกรรม Worktree
-- [[Worktree-Commands]] — รวมคำสั่ง Worktree
-- [[Parallel-Development-Concept]] — หลักการพัฒนาคู่ขนาน
-- [[Integration-and-Coordination]] — การบริหารจุดประสานงาน\n
+- [[Worktree-Concept]]: สถาปัตยกรรม Worktree
+- [[Worktree-Commands]]: รวมคำสั่ง Worktree
+- [[Parallel-Development-Concept]]: หลักการพัฒนาคู่ขนาน
+- [[Integration-and-Coordination]]: การบริหารจุดประสานงาน\n

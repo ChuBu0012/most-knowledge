@@ -59,5 +59,5 @@ git restore --source=a1b2c3d src/utils.js
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-Reset]] — คำสั่งย้อนประวัติศาสตร์ที่ครอบคลุม Commit
-- [[Undo-Command-Comparison]] — สรุปตารางเปรียบเทียบการ Undo\n
+- [[Git-Reset]]: คำสั่งย้อนประวัติศาสตร์ที่ครอบคลุม Commit
+- [[Undo-Command-Comparison]]: สรุปตารางเปรียบเทียบการ Undo\n

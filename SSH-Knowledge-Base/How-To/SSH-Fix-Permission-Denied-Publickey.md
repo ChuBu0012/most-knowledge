@@ -41,7 +41,7 @@ whoami                                  # ต้องเป็น user เด�
 cat ~/.ssh/authorized_keys              # ต้องเห็น key บรรทัดเดียวที่ตรงกับเครื่องเรา
 ```
 
-💻 เทียบกับเครื่องเรา: `cat ~/.ssh/id_ed25519.pub` — ส่วน `AAAA...` ต้องตรงกันทุกตัว
+💻 เทียบกับเครื่องเรา: `cat ~/.ssh/id_ed25519.pub`, ส่วน `AAAA...` ต้องตรงกันทุกตัว
 ไม่เจอ → ทำ [[SSH-Add-Public-Key-to-Server]] ใหม่
 
 ## ขั้น 3: Permission และ Owner (สาเหตุอันดับ 1)
@@ -100,5 +100,5 @@ sudo sshd -T | grep -Ei "pubkeyauthentication|authorizedkeysfile"
 
 ## ลึกกว่านี้
 
-- [[SSH-Handshake-and-Authentication-Anatomy]] — อ่าน verbose log เป็น
-- [[SSH-Common-Misconceptions-and-Troubleshooting]] — Error อื่นๆ
+- [[SSH-Handshake-and-Authentication-Anatomy]]: อ่าน verbose log เป็น
+- [[SSH-Common-Misconceptions-and-Troubleshooting]]: Error อื่นๆ

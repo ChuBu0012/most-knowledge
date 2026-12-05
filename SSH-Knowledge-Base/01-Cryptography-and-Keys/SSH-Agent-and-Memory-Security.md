@@ -87,7 +87,7 @@ Host *
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Passphrase-and-Key-Protection]] — กลไกการเข้ารหัสคีย์ก่อนส่งเข้า Agent
-- [[SSH-Client-Configuration-and-Aliases]] — การตั้งค่า `AddKeysToAgent` และ `UseKeychain` ในคอนฟิก
-- [[SSH-Agent-Forwarding-and-Security]] — ความเสี่ยงจากการส่งต่อ Agent Socket ไปยังเครื่องอื่น (`-A`)
-- [[SSH-Command-Reference-and-Cheatsheet]] — รวบรวมคำสั่ง `ssh-add` ทั้งหมด
+- [[SSH-Passphrase-and-Key-Protection]]: กลไกการเข้ารหัสคีย์ก่อนส่งเข้า Agent
+- [[SSH-Client-Configuration-and-Aliases]]: การตั้งค่า `AddKeysToAgent` และ `UseKeychain` ในคอนฟิก
+- [[SSH-Agent-Forwarding-and-Security]]: ความเสี่ยงจากการส่งต่อ Agent Socket ไปยังเครื่องอื่น (`-A`)
+- [[SSH-Command-Reference-and-Cheatsheet]]: รวบรวมคำสั่ง `ssh-add` ทั้งหมด

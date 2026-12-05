@@ -74,7 +74,7 @@ ssh -N -f -D 1080 chubu
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Local-Port-Forwarding]] — การทำ Forward แบบ Static 1 ต่อ 1
-- [[Foundational-Networking-and-Sockets]] — DNS Resolution และ TCP Socket Mechanics
-- [[SSH-Command-Reference-and-Cheatsheet]] — ตัวอย่างคำสั่ง SOCKS5 และ curl
-- [[SSH-Common-Misconceptions-and-Troubleshooting]] — ความเข้าใจผิดเกี่ยวกับ SSH Proxy
+- [[SSH-Local-Port-Forwarding]]: การทำ Forward แบบ Static 1 ต่อ 1
+- [[Foundational-Networking-and-Sockets]]: DNS Resolution และ TCP Socket Mechanics
+- [[SSH-Command-Reference-and-Cheatsheet]]: ตัวอย่างคำสั่ง SOCKS5 และ curl
+- [[SSH-Common-Misconceptions-and-Troubleshooting]]: ความเข้าใจผิดเกี่ยวกับ SSH Proxy

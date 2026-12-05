@@ -82,6 +82,6 @@ graph TD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Worktree-Commands]] — คู่มือคำสั่งจัดการ Worktree
-- [[Worktree-vs-Clone]] — เปรียบเทียบ Worktree กับการ Clone แบบดั้งเดิม
-- [[Worktree-with-AI-Agents]] — การจัดเวิร์กโฟลว์ให้ AI Agents ทำงานคู่ขนาน\n
+- [[Worktree-Commands]]: คู่มือคำสั่งจัดการ Worktree
+- [[Worktree-vs-Clone]]: เปรียบเทียบ Worktree กับการ Clone แบบดั้งเดิม
+- [[Worktree-with-AI-Agents]]: การจัดเวิร์กโฟลว์ให้ AI Agents ทำงานคู่ขนาน\n

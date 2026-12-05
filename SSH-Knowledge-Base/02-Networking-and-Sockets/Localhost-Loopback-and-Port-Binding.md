@@ -79,13 +79,13 @@ flowchart LR
 ## 3. วิธีการแก้ปัญหาการเข้าถึงข้ามเครื่อง
 
 หากต้องการให้ Ubuntu เข้าถึง Web Server บน Mac ที่ผูกอยู่กับ `127.0.0.1:8000` มี 2 ทางเลือก:
-1. **แก้ Binding เป็น `0.0.0.0` บน Mac:** แล้วให้ Ubuntu เรียกผ่าน IP ของ Mac ตรง ๆ (เช่น `http://192.168.64.1:8000`) — *แต่วิธีนี้ทำให้ใครในวงแลนก็เข้าถึงได้ ไม่ปลอดภัย*
+1. **แก้ Binding เป็น `0.0.0.0` บน Mac:** แล้วให้ Ubuntu เรียกผ่าน IP ของ Mac ตรง ๆ (เช่น `http://192.168.64.1:8000`): *แต่วิธีนี้ทำให้ใครในวงแลนก็เข้าถึงได้ ไม่ปลอดภัย*
 2. **ใช้ SSH Remote Port Forwarding (`-R`):** ยิงท่อ SSH จาก Mac ไปเปิดพอร์ตบน Ubuntu เพื่อส่งข้อมูลกลับมายัง Mac แบบปลอดภัย ([[SSH-Remote-Port-Forwarding]])
 
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Remote-Port-Forwarding]] — วิธีแก้ปัญหา Localhost ข้ามเครื่องด้วย Reverse Tunnel
-- [[SSH-Local-Port-Forwarding]] — การส่ง Traffic จาก Client ไปเข้า Localhost ของ Server
-- [[Foundational-Networking-and-Sockets]] — โครงสร้าง Socket และการทำงานของ Network Namespaces
-- [[SSH-Common-Misconceptions-and-Troubleshooting]] — รวมความเข้าใจผิดเกี่ยวกับ Loopback
+- [[SSH-Remote-Port-Forwarding]]: วิธีแก้ปัญหา Localhost ข้ามเครื่องด้วย Reverse Tunnel
+- [[SSH-Local-Port-Forwarding]]: การส่ง Traffic จาก Client ไปเข้า Localhost ของ Server
+- [[Foundational-Networking-and-Sockets]]: โครงสร้าง Socket และการทำงานของ Network Namespaces
+- [[SSH-Common-Misconceptions-and-Troubleshooting]]: รวมความเข้าใจผิดเกี่ยวกับ Loopback

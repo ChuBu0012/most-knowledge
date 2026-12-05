@@ -73,6 +73,6 @@ flowchart TD
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Merge-Conflict]] — เจาะลึก Conflict Markers
-- [[Integration-and-Coordination]] — การประสานงานลดความเสี่ยง
-- [[Parallel-Development-Concept]] — การพัฒนาคู่ขนาน\n
+- [[Merge-Conflict]]: เจาะลึก Conflict Markers
+- [[Integration-and-Coordination]]: การประสานงานลดความเสี่ยง
+- [[Parallel-Development-Concept]]: การพัฒนาคู่ขนาน\n

@@ -86,5 +86,5 @@ sequenceDiagram
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Fetch-Pull-Push]] — เปรียบเทียบ Fetch, Pull และ Push อย่างละเอียด
-- [[Upstream-and-Tracking-Branch]] — ความสัมพันธ์ของ Tracking Branch\n
+- [[Fetch-Pull-Push]]: เปรียบเทียบ Fetch, Pull และ Push อย่างละเอียด
+- [[Upstream-and-Tracking-Branch]]: ความสัมพันธ์ของ Tracking Branch\n

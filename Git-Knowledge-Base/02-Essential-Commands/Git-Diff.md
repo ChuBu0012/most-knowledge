@@ -83,6 +83,6 @@ git diff src/config.json
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Daily-Git-Commands]] — คำสั่งประจำวัน
-- [[Git-Add-and-Staging]] — การคัดเลือกการเปลี่ยนแปลง
-- [[Git-Show-and-Blame]] — การดู Diff ของ Commit เก่าในอดีต\n
+- [[Daily-Git-Commands]]: คำสั่งประจำวัน
+- [[Git-Add-and-Staging]]: การคัดเลือกการเปลี่ยนแปลง
+- [[Git-Show-and-Blame]]: การดู Diff ของ Commit เก่าในอดีต\n

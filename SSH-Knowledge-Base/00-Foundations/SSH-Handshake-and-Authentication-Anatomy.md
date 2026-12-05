@@ -108,7 +108,7 @@ flowchart LR
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[SSH-Architecture-and-Fundamentals]] — เลเยอร์ของโปรโตคอล SSH
-- [[Asymmetric-Cryptography-and-Key-Generation]] — ทฤษฎีการสร้างและตรวจสอบ Digital Signature
-- [[SSH-Agent-and-Memory-Security]] — การทำงานของ Agent ในขั้นตอนส่ง Signature
-- [[Foundational-Networking-and-Sockets]] — กลไก TCP 3-Way Handshake
+- [[SSH-Architecture-and-Fundamentals]]: เลเยอร์ของโปรโตคอล SSH
+- [[Asymmetric-Cryptography-and-Key-Generation]]: ทฤษฎีการสร้างและตรวจสอบ Digital Signature
+- [[SSH-Agent-and-Memory-Security]]: การทำงานของ Agent ในขั้นตอนส่ง Signature
+- [[Foundational-Networking-and-Sockets]]: กลไก TCP 3-Way Handshake

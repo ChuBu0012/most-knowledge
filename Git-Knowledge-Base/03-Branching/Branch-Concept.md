@@ -71,7 +71,7 @@ graph LR
 ---
 
 ## 🔗 โน้ตที่เกี่ยวข้อง
-- [[Git-References-and-HEAD]] — การทำงานของ Refs และ HEAD
-- [[Branch-Commands]] — คำสั่งสร้าง สลับ และลบกิ่ง
-- [[Detached-HEAD]] — สภาวะเมื่อ HEAD หลุดออกจาก Branch
-- [[Git-Merge]] — การผสานกิ่งและการจัดการ Fast-forward\n
+- [[Git-References-and-HEAD]]: การทำงานของ Refs และ HEAD
+- [[Branch-Commands]]: คำสั่งสร้าง สลับ และลบกิ่ง
+- [[Detached-HEAD]]: สภาวะเมื่อ HEAD หลุดออกจาก Branch
+- [[Git-Merge]]: การผสานกิ่งและการจัดการ Fast-forward\n

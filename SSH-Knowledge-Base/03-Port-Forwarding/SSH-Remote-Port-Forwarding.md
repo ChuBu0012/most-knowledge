@@ -73,7 +73,7 @@ GatewayPorts yes
 ---
 
 ## 🔗 โหนดความรู้ที่เกี่ยวข้อง (Related Nodes)
-- [[Localhost-Loopback-and-Port-Binding]] — ทำไม `localhost` ข้ามเครื่องถึงไม่ทำงาน
-- [[SSH-Local-Port-Forwarding]] — การทำ Forwarding ในทิศทางปกติ (-L)
-- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]] — ทางเลือกการเปิด Dynamic SOCKS Proxy (-D)
-- [[SSH-Command-Reference-and-Cheatsheet]] — สรุปตัวเลือกคำสั่ง `-R`
+- [[Localhost-Loopback-and-Port-Binding]]: ทำไม `localhost` ข้ามเครื่องถึงไม่ทำงาน
+- [[SSH-Local-Port-Forwarding]]: การทำ Forwarding ในทิศทางปกติ (-L)
+- [[SSH-Dynamic-Port-Forwarding-and-SOCKS5]]: ทางเลือกการเปิด Dynamic SOCKS Proxy (-D)
+- [[SSH-Command-Reference-and-Cheatsheet]]: สรุปตัวเลือกคำสั่ง `-R`
