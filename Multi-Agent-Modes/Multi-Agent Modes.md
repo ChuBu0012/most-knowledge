@@ -12,18 +12,19 @@ status: published
 - [[Orchestrator]] — ควบคุมลำดับงานด้วยโค้ด/สคริปต์ (Fan-out & Pipeline)
 - [[Sub-agents]] — แตกงานย่อยแบบ Parent–Child เพื่อแยก Context
 - [[Swarm]] — ทีม Agent ทำงานขนานกันผ่าน Shared Message Board
+- [[Teamwork]] — ทีม Autonomous End-to-End พร้อม Interview, Spec และ Gate Verification
+- [[Boost]] — โหมดคิดเชิงลึก, วางแผนกลยุทธ์ และตรวจสอบเข้มงวดสำหรับ Coder / Investigator
 
 ---
 
 ## ตารางเปรียบเทียบทั้ง 3 โหมด
 
-| หัวข้อ | [[Orchestrator]] | [[Sub-agents]] | [[Swarm]] |
-| :--- | :--- | :--- | :--- |
-| **การควบคุม** | ควบคุมด้วยโค้ด/สคริปต์ | Parent สั่ง Child เป็นงานๆ | Coordinator คุมทิศทาง + Workers คุยกันเองได้ |
-| **การสื่อสาร** | Return value / Pipeline | Parent <-> Child เท่านั้น | **Shared Message Board** (`@mention` หากันได้) |
-| **ความยืดหยุ่น** | ตายตัว (Deterministic) | ปานกลาง จบในงานย่อย | สูง ปรับแผนและตกลง contract ข้ามสายงานได้ |
-| **การรอ & ต้นทุน** | รันตามขั้นตอนจนจบสคริปต์ | รอผลลัพธ์กลับ Parent | `waiting` ไม่เสีย token จนกว่าจะถูก `@` เรียก |
-| **เหมาะกับงาน** | งานปริมาณมากที่รูปแบบซ้ำๆ | งานเฉพาะทาง 1–2 ชิ้น | งานหลายส่วนที่ทำพร้อมกันและต้องประสานงานกัน |
+| หัวข้อ | [[Orchestrator]] | [[Sub-agents]] | [[Swarm]] | [[Teamwork]] | [[Boost]] |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **การควบคุม** | โค้ด/สคริปต์ | Parent สั่ง Child | Coordinator + Board | ระบบจัดทีมครบวงจร | วิเคราะห์ลึก + ตรวจเข้ม |
+| **การสื่อสาร** | Pipeline / Return | Parent <-> Child | Shared Board (`@name`) | Spec + Cron + Gates | Multi-perspective |
+| **จุดเด่น** | Scale งานซ้ำได้สูง | แยก Context สะอาด | คุยตกลงข้ามสายงาน | ครบตั้งแต่ Interview ถึง Gate 2 | แม่นยำสำหรับงานยาก |
+| **เหมาะกับงาน** | Fan-out หลายสิบไฟล์ | งานเฉพาะทาง 1–2 ชิ้น | แบ่งส่วนทำขนาน | โปรเจกต์ใหญ่ครบวงจร | Coder / Investigator ซับซ้อน |
 
 ---
 
@@ -38,6 +39,7 @@ status: published
 
 ## Case Study จากโปรเจกต์จริง
 
-- [[Orchestrator-Use-Cases]] — ตัวอย่างการใช้ **Orchestrator** (Fan-out 50 ไฟล์ & Staged PR Pipeline)
-- [[Sub-agents-Use-Cases]] — ตัวอย่างการใช้ **Sub-agents** (Research + Security Review + Browser Verification)
-- [[Swarm-URL-Shortener]] — ตัวอย่างการใช้ **Swarm** (`/swarm`) สร้างโปรเจกต์ URL Shortener + Click Analytics (`swarm-test`) พร้อม Sequence Diagram
+- **[[Orchestrator-Use-Cases]]** — ตัวอย่างการใช้ **Orchestrator** (Fan-out 50 ไฟล์ & Staged PR Pipeline)
+- **[[Sub-agents-Use-Cases]]** — ตัวอย่างการใช้ **Sub-agents** (Research + Security Review + Browser Verification)
+- **[[Swarm-URL-Shortener]]** — ตัวอย่างการใช้ **Swarm** (`/swarm`) สร้าง URL Shortener + Click Analytics
+- **[[Teamwork-URL-Shortener]]** — ตัวอย่างการใช้ **Teamwork** (`/teamwork`) สร้าง URL Shortener พร้อม Interview, Spec, และ Gate 2 (`challenger`)

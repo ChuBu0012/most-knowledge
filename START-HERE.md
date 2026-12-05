@@ -92,7 +92,10 @@ status: published
 | คุมลำดับงานด้วยโค้ด / สคริปต์ (Fan-out & Pipeline) | [[Orchestrator]] |
 | แตกงานย่อยแบบ Parent–Child เพื่อแยก Context | [[Sub-agents]] |
 | ทำงานขนานกันผ่าน Shared Message Board (`/swarm`) | [[Swarm]] |
-| ดูตัวอย่างการทำงานจริงโปรเจกต์ URL Shortener (`swarm-test`) | [[Swarm-URL-Shortener]] |
+| ทีม Autonomous End-to-End พร้อม Interview & Gate (`/teamwork`) | [[Teamwork]] |
+| โหมดคิดเชิงลึก & ตรวจเข้มสำหรับ Coder / Investigator (`/boost`) | [[Boost]] |
+| ดูตัวอย่างการทำงานจริง `/swarm` โปรเจกต์ URL Shortener | [[Swarm-URL-Shortener]] |
+| ดูตัวอย่างการทำงานจริง `/teamwork` โปรเจกต์ URL Shortener | [[Teamwork-URL-Shortener]] |
 | ดูตัวอย่าง Use Case ของ Orchestrator (Fan-out & Pipeline) | [[Orchestrator-Use-Cases]] |
 | ดูตัวอย่าง Use Case ของ Sub-agents (Research, Review, Browser) | [[Sub-agents-Use-Cases]] |
 
