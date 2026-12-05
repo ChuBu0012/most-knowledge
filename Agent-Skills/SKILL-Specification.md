@@ -31,6 +31,18 @@ status: published
 | `metadata` | ไม่ | Key-value map ที่ทั้ง key และ value เป็น string เช่น `author`, `version` |
 | `allowed-tools` | ไม่ | รายการ tool ที่อนุญาตล่วงหน้า คั่นด้วยเว้นวรรค เช่น `Bash(git:*) Read` (ยังเป็น experimental แต่ละ client รองรับไม่เท่ากัน) |
 
+### Client Extended Frontmatter (ส่วนเสริมของ Client)
+
+นอกจากสเปกกลางของ `agentskills.io` แล้ว client อย่าง Claude Code หรือ Antigravity รองรับฟิลด์เสริมเพื่อคุมการเรียกใช้ (หากต้องการให้ skill พกพาข้ามทุก client ได้ ควรใช้เฉพาะฟิลด์มาตรฐานด้านบนเป็นหลัก):
+
+| ฟิลด์ | ค่าเริ่มต้น | หน้าที่และการใช้งาน |
+|---|---|---|
+| `disable-model-invocation` | `false` | ตั้งเป็น `true` เพื่อไม่ให้โมเดลเรียก skill นี้เองอัตโนมัติ (ตัดออกจาก Tier 1 catalog, ไม่ preload เข้า subagent และไม่รันใน scheduled task) ผู้ใช้ยังเรียกตรงๆ ผ่าน `/skill-name` หรือ `$skill-name` ได้ เหมาะกับคำสั่งที่มี side effect เช่น `/deploy` |
+| `user-invocable` | `true` | ตั้งเป็น `false` เพื่อซ่อนจากเมนู `/` ให้โมเดลเป็นฝ่ายเรียกใช้เองเท่านั้น เหมาะกับ background knowledge ที่ผู้ใช้ไม่ควรสั่งรันตรงๆ |
+| `when_to_use` | ไม่มี | ตัวอย่างประโยคหรือเงื่อนไขเสริมว่าเมื่อไรควรเรียก skill โดย client จะนำไปต่อท้าย `description` ใน catalog |
+| `argument-hint` | ไม่มี | ข้อความใบ้รูปแบบ argument ตอน autocomplete เช่น `[issue-number]` หรือ `[filename] [format]` |
+| `arguments` | ไม่มี | ชื่อตัวแปรสำหรับรับค่าตามลำดับตำแหน่งเพื่อนำไปแทนที่ใน `$name` |
+
 ### ตัวอย่าง Valid กับ Invalid
 
 - `name` ที่ถูกต้อง: `pdf-processing`, `data-analysis`, `code-review`
@@ -59,7 +71,7 @@ status: published
   - `description` ว่างหรือหายไป หรือ YAML parse ไม่ได้เลย: ข้าม skill นั้นและบันทึก error
 
 ### การเปิดเผยและการเรียกใช้ (Disclosure & Activation)
-- Catalog (Tier 1): ส่ง `name`, `description` (และอาจมี `location`) เข้า system prompt หรือคำอธิบาย tool ในรูปแบบ `<available_skills>` หากไม่มี skill ที่เปิดใช้งานอยู่ ให้ตัดส่วน catalog และ activation tool ออกทั้งหมด
+- Catalog (Tier 1): ส่ง `name`, `description` (และอาจมี `location`) เข้า system prompt หรือคำอธิบาย tool ในรูปแบบ `<available_skills>` โดยต้องคัด skill ที่ถูกปิดใช้งาน, ติด permission, หรือตั้ง `disable-model-invocation: true` ออกทั้งหมดเพื่อไม่ให้โมเดลเสียรอบเรียกใช้สิ่งที่รันไม่ได้ และหากไม่มี skill ที่เปิดใช้งานอยู่เลย ให้ตัดส่วน catalog และ activation tool ออกทั้งหมด
 - Activation (Tier 2):
   - Model-driven: โมเดลสั่งอ่าน `SKILL.md` ด้วย tool อ่านไฟล์ หรือเรียก dedicated tool (เช่น `activate_skill` ที่มี enum รายชื่อ skill)
   - User-explicit: ผู้ใช้พิมพ์ `/skill-name` หรือ `$skill-name` แล้ว client ฉีดเนื้อหาเข้า context โดยตรง
