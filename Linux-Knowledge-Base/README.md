@@ -26,6 +26,20 @@ flowchart LR
 4. [[Environment-Variables-and-PATH]]: `export`, PATH หาโปรแกรมยังไง
 5. [[System-Identity-hostname-uname]]: `hostname`, `uname`, `/etc/os-release`
 
+## System Administration & Permissions
+
+1. [[01-Umask]]: Default Permission ของไฟล์และ Directory ใหม่ (`umask`, `.bashrc`, `UMask=`)
+2. [[02-User-Management]]: UID/GID, `/etc/passwd`, `/etc/shadow`, `useradd`, `usermod`, `userdel`
+3. [[03-Group-Management]]: Primary vs Supplementary Group, `/etc/group`, `newgrp`, Shared Directory
+4. [[04-Privilege-Management]]: Authentication vs Authorization, `sudo`, `su`, `/etc/sudoers`, `visudo`
+5. [[Linux-chmod-Permissions]]: การจัดการสิทธิ์ไฟล์ด้วย `chmod` (Symbolic & Octal)
+6. [[chown-chgrp]]: การเปลี่ยนเจ้าของไฟล์และกลุ่มด้วย `chown` และ `chgrp`
+
+## Hands-on Labs & Troubleshooting
+
+- **Labs:** [[Lab-Umask]] · [[Lab-User-Management]] · [[Lab-Group-Management]]
+- **Troubleshooting:** [[Linux-Common-Issues]]
+
 ## How-To
 
 - [[Linux-Check-System-Info]] · [[Linux-Change-Hostname]]
