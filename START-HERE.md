@@ -31,6 +31,7 @@ tags: [knowledge-base, start-here, navigation, dashboard]
 |---|---|
 | **Git** | [[Git-Home]] · [[Git-Command-Cheatsheet]] |
 | **Power BI** | [[PowerBI-Home]] · [[PowerBI-DAX-and-M-Cheatsheet]] |
+| **Excel (Microsoft 365)** | [[Excel-Home]] · [[Excel-Shortcuts-and-Formulas-Cheatsheet]] |
 | **Linux / Shell** | [[Linux-Home]] · [[Linux-Command-Cheatsheet]] |
 | **SSH** | [[SSH-Home]] · [[SSH-Command-Reference-and-Cheatsheet]] |
 | **AI Agent Engineering** | [[AI-Agent-Engineering-Home]] |
