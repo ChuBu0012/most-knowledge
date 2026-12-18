@@ -122,6 +122,17 @@ status: published
 | หลักการเขียน Skill, การปรับ `description` และวิธีทำ Eval วัดผล | [[Skill-Authoring-and-Evaluation]] |
 | สร้างและตรวจสอบ Agent Skill (`SKILL.md`) ใหม่ | [[Skill-Create-and-Validate]] |
 
+## AI Agent Engineering
+
+ภาพรวมทั้งชุด (Groups 1–14): [[AI-Agent-Engineering/README|AI Agent Engineering Overview]]
+
+| อยากทำ / รู้ | เปิด |
+|---|---|
+| จัด Context Window, แก้ Lost in the Middle, ตั้ง Agentic RAG และออกแบบ Memory | [[Agent-Design-Context-RAG-Memory]] |
+| เลือก Planning Strategy (Workflow / ReAct / LATS) และตัดสินใจ Single vs Multi-Agent | [[Agent-Choose-Planning-and-MultiAgent]] |
+| วาง Security Guardrails (OWASP ASI), Least Privilege, Sandbox และระบบ HITL | [[Agent-Harden-Security-and-HITL]] |
+| วางระบบ Eval (Trajectory + Regression), คุม GCA Loop Budget และ Optimize ด้วย DSPy | [[Agent-Evaluate-and-Optimize-Loop]] |
+
 ---
 
 ## อยากรู้ว่ามันทำงานยังไง
@@ -134,3 +145,4 @@ status: published
 - Animation → [[00 - Code-Generated Animation]]
 - JEV → [[JEV/README|JEV: แผนที่ความรู้]] · [[00 - JEV System One Overview]]
 - Multi-Agent → [[Multi-Agent-Modes/Multi-Agent Modes|Multi-Agent: แผนที่ความรู้]]
+- AI Agent Engineering → [[AI-Agent-Engineering/README|AI Agent Engineering: แผนที่ความรู้]] · [[Agent-Foundation-Context-RAG-Memory|Groups 1–4]] · [[Agent-Execution-Planning-Verification|Groups 5–7]] · [[Agent-Production-HITL-Eval-GCA|Groups 8–12]] · [[Agent-Security-and-Optimization|Groups 13–14]]
