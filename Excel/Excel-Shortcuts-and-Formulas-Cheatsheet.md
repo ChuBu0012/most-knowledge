@@ -10,13 +10,15 @@ aliases:
   - excel formulas
   - คีย์ลัด excel
   - รวมสูตร excel
+  - รวมสูตรและคีย์ลัด excel
+  - excel formulas and shortcuts
   - custom number format
 tags: [excel, cheatsheet, shortcuts, formulas, formatting, reference]
 ---
 
 # Excel 365 Cheatsheet: Shortcuts (Win & Mac), Formulas & Custom Formats
 
-> กลับหน้าหลักหัวข้อ → [[Excel-Home]]
+> กลับหน้าหลักหัวข้อ → [[Excel-Home]] · ข้ามไปส่วน: [[#1. Essential Keyboard Shortcuts (Windows & Mac)|Shortcuts]] · [[#2. Master Workplace Formulas Reference|Formulas]] · [[#3. Custom Number Format Codes (`Ctrl+1` / `Cmd+1` > Custom)|Custom Formats]] · [[#4. Common Formula Errors|Errors]]
 
 ---
 
@@ -49,7 +51,7 @@ tags: [excel, cheatsheet, shortcuts, formulas, formatting, reference]
 | รูปแบบ สกุลเงิน / % / คั่นหลักพัน | `Ctrl + Shift + $` / `%` / `!` | `Control + Shift + $` / `%` / `!` | `!` = คั่นหลักพันพร้อมทศนิยม 2 ตำแหน่ง |
 | AutoSum (`=SUM(...)`) | `Alt + =` | `Cmd + Shift + T` | วางเคอร์เซอร์ใต้คอลัมน์ตัวเลขแล้วกด |
 | สลับล็อก `$A$1` | `F4` | `Cmd + T` (หรือ `Fn + F4`) | วน `A1` → `$A$1` → `A$1` → `$A1` |
-| แสดงสูตรทั้งหมดในชีต | `Ctrl + ~` | `Control + \`` | ตรวจเช็กเซลล์ที่ถูกคีย์ทับสูตร |
+| แสดงสูตรทั้งหมดในชีต | `Ctrl + ~` | `Control + `` | ตรวจเช็กเซลล์ที่ถูกคีย์ทับสูตร |
 | สร้าง Excel Table | `Ctrl + T` | `Cmd + T` | แปลงช่วงข้อมูลเป็น Table อัจฉริยะ |
 | เปิด/ปิด Filter | `Ctrl + Shift + L` | `Cmd + Shift + F` | กดปิดแล้วเปิดใหม่เพื่อล้าง Filter ทั้งหมด |
 | Total Row ใน Table | `Ctrl + Shift + T` | `Control + Shift + T` | เพิ่มแถวสรุปท้ายตารางด้วย `SUBTOTAL` |
