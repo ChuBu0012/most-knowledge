@@ -35,6 +35,11 @@ flowchart LR
 5. [[Linux-chmod-Permissions]]: การจัดการสิทธิ์ไฟล์ด้วย `chmod` (Symbolic & Octal)
 6. [[chown-chgrp]]: การเปลี่ยนเจ้าของไฟล์และกลุ่มด้วย `chown` และ `chgrp`
 
+## Filesystem, Mount & Links
+
+1. [[Linux-Mount-umount-and-fstab]]: `umount`, แก้ปัญหา `target is busy`, `/etc/fstab` 6 fields และ Lab `tmpfs`
+2. [[Linux-Hard-Link-vs-Soft-Link]]: เปรียบเทียบ Hard Link vs Soft Link, การตรวจ Inode และ `ln -sfn`
+
 ## Hands-on Labs & Troubleshooting
 
 - **Labs:** [[Lab-Umask]] · [[Lab-User-Management]] · [[Lab-Group-Management]]
