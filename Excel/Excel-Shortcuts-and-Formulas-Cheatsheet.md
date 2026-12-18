@@ -35,6 +35,7 @@ tags: [excel, cheatsheet, shortcuts, formulas, formatting, reference]
 | เลือกทั้งตาราง / ทั้งชีต | `Ctrl + A` | `Cmd + A` | กดครั้งที่ 1 = ตาราง, ครั้งที่ 2 = ทั้งชีต |
 | เลือกทั้งแถว / ทั้งคอลัมน์ | `Shift + Space` / `Ctrl + Space` | `Shift + Space` / `Control + Space` | ใช้ก่อนแทรก/ลบแถวหรือคอลัมน์ |
 | เปิดหน้าต่าง Go To / Special | `Ctrl + G` หรือ `F5` | `Control + G` หรือ `F5` | กด `Special...` เพื่อเลือกเฉพาะ Blanks/Formulas |
+| เลือกเฉพาะเซลล์ที่มองเห็น (Visible) | `Alt + ;` | `Cmd + Shift + Z` | ใช้ก่อน Copy ตารางที่ Filter อยู่ไม่ให้แถวซ่อนติดไป |
 | สลับชีตถัดไป / ก่อนหน้า | `Ctrl + PgDn` / `PgUp` | `Option + Right` / `Left Arrow` | เร็วกว่าคลิกแท็บด้านล่าง |
 
 ### Editing, Formatting & Formulas
@@ -55,6 +56,8 @@ tags: [excel, cheatsheet, shortcuts, formulas, formatting, reference]
 | สร้าง Excel Table | `Ctrl + T` | `Cmd + T` | แปลงช่วงข้อมูลเป็น Table อัจฉริยะ |
 | เปิด/ปิด Filter | `Ctrl + Shift + L` | `Cmd + Shift + F` | กดปิดแล้วเปิดใหม่เพื่อล้าง Filter ทั้งหมด |
 | Total Row ใน Table | `Ctrl + Shift + T` | `Control + Shift + T` | เพิ่มแถวสรุปท้ายตารางด้วย `SUBTOTAL` |
+| เปิด Name Manager / Quick Chart | `Ctrl + F3` / `Alt + F1` | `Cmd + F3` / `Fn + Option + F1` | จัดการ Named Ranges หรือเสกกราฟทันที |
+| Evaluate ส่วนของสูตร | `F9` | `Fn + F9` | ลากคลุมส่วนใน Formula Bar แล้วกดดูค่า (กด `Esc` ออก) |
 
 ---
 
@@ -125,6 +128,15 @@ tags: [excel, cheatsheet, shortcuts, formulas, formatting, reference]
 | `VSTACK` / `HSTACK` | `=VSTACK(Jan!A2:D10, Feb!A2:D10)` | ต่อหลายตารางเข้าด้วยกันแนวตั้ง/แนวนอน |
 | `TAKE` / `DROP` | `=TAKE(SORT(A2:C50, 3, -1), 5)` | ตัดเอาเฉพาะ Top 5 แถวแรก หรือตัดแถวส่วนเกินออก |
 | `LET` | `=LET(net, B2*C2, IF(net>50000, net*0.95, net))` | ตั้งชื่อตัวแปรภายในสูตรให้อ่านง่ายและลดการคำนวณซ้ำ |
+| `GROUPBY` / `PIVOTBY` | `=GROUPBY(A1:A50, C1:C50, SUM, 3)` | สรุปตารางแบบ PivotTable ด้วยสูตรเดียว (อัปเดตสด) |
+| `LAMBDA` / `SCAN` | `=SCAN(0, B2:B10, LAMBDA(acc, x, acc+x))` | สร้างฟังก์ชันใช้เอง หรือคำนวณ Running Total แบบ Spill |
+
+### Financial & Statistical Functions
+| ฟังก์ชัน | Syntax | การใช้งานจริง |
+| :--- | :--- | :--- |
+| `PMT` | `=PMT(6%/12, 36, -500000)` | คำนวณค่างวดผ่อนชำระรายเดือน |
+| `XNPV` / `XIRR` | `=XIRR(values, dates)` | ประเมินผลตอบแทนโครงการจากกระแสเงินสดตามวันที่จริง |
+| `RANK.EQ` / `STDEV.S` | `=RANK.EQ(B2, $B$2:$B$20, 0)` | จัดอันดับ (`0` = มากไปน้อย) และวัดส่วนเบี่ยงเบนมาตรฐาน |
 
 ---
 
@@ -153,3 +165,5 @@ tags: [excel, cheatsheet, shortcuts, formulas, formatting, reference]
 | `#REF!` | ลบแถว/คอลัมน์ที่สูตรอ้างถึง | กด `Ctrl+Z` / `Cmd+Z` หรือแก้ช่วงอ้างอิง |
 | `#N/A` | Lookup ไม่พบค่า | เช็ก Text vs Number, `TRIM()`, หรือใส่ `if_not_found` ใน `XLOOKUP` |
 | `#SPILL!` | มีค่าขวาง Dynamic Array หรือสูตรอยู่ใน Table | ลบเซลล์ที่ขวาง หรือย้ายสูตรออกนอก Excel Table |
+| `#CALC!` | Dynamic Array คืนค่าว่าง (`FILTER` ไม่เจอ) หรือ `LAMBDA` ผิดรูป | ใส่ค่าสำรองใน argument สุดท้ายของ `FILTER` |
+| `#NUM!` | ค่าตัวเลขผิดหลักคณิตศาสตร์ (เช่น `SQRT(-1)`) | ตรวจค่าติดลบหรือช่วงตัวเลขต้นทาง |
