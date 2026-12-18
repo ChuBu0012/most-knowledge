@@ -1,13 +1,18 @@
 ---
 title: Sub-agents
-tags: [ai, multi-agent, sub-agents, delegation]
+topic: multi-agent-modes
 type: concept
 status: published
+updated: 2026-12-18
+aliases:
+  - sub agents
+  - Sub-agents
+tags: [multi-agent-modes, ai, multi-agent, sub-agents, delegation]
 ---
 
 # Sub-agents
 
-> กลับไปหน้าหลัก: [[Multi-Agent Modes]]
+> กลับไปหน้าหลัก: [[Multi-Agent-Modes-Home|Multi-Agent Modes]]
 
 **Sub-agents** คือรูปแบบ **Parent/Child Delegation** ที่ Agent หลัก (Parent) เรียก Agent เฉพาะทางขึ้นมาช่วยทำงานย่อยใน conversation แยก เพื่อไม่ให้ context หลักรกหรือเต็มเร็ว
 

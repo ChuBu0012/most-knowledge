@@ -1,18 +1,20 @@
 ---
-title: "Model, Context, RAG และ Memory (Groups 1–4)"
+title: Model, Context, RAG และ Memory (Groups 1–4)
+topic: ai-agent-engineering
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - Inference-Time Compute
   - Lost in the Middle
   - Agentic RAG
   - Memory Paging
-tags: [ai, agent-engineering, concept, context, rag, memory]
-type: concept
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, concept, context, rag, memory]
 ---
 
 # Model, Context, RAG และ Memory (Groups 1–4)
 
-ภาพรวมของชั้นฐานรากที่กำหนดว่าโมเดลจะใช้ความสามารถคิดมากแค่ไหน และจะเห็นข้อมูลอะไรในแต่ละรอบการทำงาน → กลับไปที่ [[AI-Agent-Engineering/README|AI Agent Engineering Overview]]
+ภาพรวมของชั้นฐานรากที่กำหนดว่าโมเดลจะใช้ความสามารถคิดมากแค่ไหน และจะเห็นข้อมูลอะไรในแต่ละรอบการทำงาน → กลับไปที่ [[AI-Agent-Engineering-Home|AI Agent Engineering Overview]]
 
 ---
 

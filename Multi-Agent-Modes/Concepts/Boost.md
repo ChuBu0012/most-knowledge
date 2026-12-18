@@ -1,13 +1,17 @@
 ---
 title: Boost
-tags: [ai, multi-agent, boost, coder, investigator, verification]
+topic: multi-agent-modes
 type: concept
 status: published
+updated: 2026-12-18
+aliases:
+  - boost
+tags: [multi-agent-modes, ai, multi-agent, boost, coder, investigator, verification]
 ---
 
 # Boost (`/boost`)
 
-> กลับไปหน้าหลัก: [[Multi-Agent Modes]]
+> กลับไปหน้าหลัก: [[Multi-Agent-Modes-Home|Multi-Agent Modes]]
 
 **Boost** (`/boost`) คือโหมดการทำงานสำหรับ **โปรเจกต์เขียนโค้ดหรือวิจัยที่ซับซ้อน** ซึ่งต้องการ **การคิดเชิงลึก (Deep Thinking), การวางแผนเชิงกลยุทธ์ (Strategic Planning), มุมมองที่หลากหลาย (Multiple Perspectives), และการตรวจสอบอย่างเข้มงวด (Rigorous Verification)**
 

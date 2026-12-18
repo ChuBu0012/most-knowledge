@@ -1,12 +1,14 @@
 ---
 title: "How-To: สร้างและตรวจสอบ Agent Skill (SKILL.md)"
+topic: agent-skills
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - create agent skill
   - skills-ref validate
   - สร้าง skill ใหม่
 tags: [ai, agent-skills, how-to]
-type: how-to
-status: published
 ---
 
 # สร้างและตรวจสอบ Agent Skill (`SKILL.md`)
@@ -58,4 +60,4 @@ skills-ref validate .agents/skills/my-skill
 
 ## ลึกกว่านี้
 
-[[Agent Skills]] · [[SKILL-Specification]] · [[Skill-Authoring-and-Evaluation]]
+[[Agent-Skills-Home|Agent Skills]] · [[SKILL-Specification]] · [[Skill-Authoring-and-Evaluation]]

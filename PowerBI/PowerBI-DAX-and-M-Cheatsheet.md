@@ -1,13 +1,20 @@
 ---
-title: Power BI DAX & Power Query M Cheatsheet
-tags: [powerbi, dax, power-query, cheatsheet]
-type: cheatsheet
+title: "Power BI DAX & Power Query M Cheatsheet"
+topic: powerbi
+type: reference
 status: published
+updated: 2026-12-18
+aliases:
+  - dax cheatsheet
+  - power query m cheatsheet
+  - รวมสูตร dax
+  - สูตร power bi
+tags: [powerbi, dax, power-query, cheatsheet]
 ---
 
 # Power BI: DAX & Power Query M Cheatsheet
 
-> กลับหน้าแผนที่ → [[README|Power BI Home]]
+> กลับหน้าแผนที่ → [[PowerBI-Home|Power BI Home]]
 
 ## DAX Quick Reference
 

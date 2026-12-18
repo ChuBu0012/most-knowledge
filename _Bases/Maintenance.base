@@ -1,0 +1,37 @@
+properties:
+  note.topic:
+    displayName: Topic
+  note.type:
+    displayName: Type
+  note.status:
+    displayName: Status
+  note.updated:
+    displayName: Updated
+views:
+  - type: table
+    name: Needs Review / Draft
+    filters:
+      or:
+        - status == "needs-review"
+        - status == "draft"
+        - status == "outdated"
+    order:
+      - file.name
+      - topic
+      - type
+      - status
+      - updated
+  - type: table
+    name: Legacy (Pending Migration)
+    filters:
+      and:
+        - file.ext == "md"
+        - file.name != "START-HERE"
+        - or:
+            - "!note.topic"
+            - "!note.updated"
+    order:
+      - file.folder
+      - file.name
+      - type
+      - status

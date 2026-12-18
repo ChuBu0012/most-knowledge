@@ -1,12 +1,14 @@
 ---
-title: "00 - JEV System One Overview"
+title: 00 - JEV System One Overview
+topic: jev
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - system one model
   - RLCD
   - Jevons Paradox
 tags: [jev, concept, overview]
-type: concept
-status: published
 ---
 
 # 00 - JEV System One Overview

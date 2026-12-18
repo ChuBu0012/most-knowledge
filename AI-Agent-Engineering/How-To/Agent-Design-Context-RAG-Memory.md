@@ -1,13 +1,15 @@
 ---
 title: "How-To: จัด Context Window, ตั้งค่า Agentic RAG และออกแบบ Memory"
+topic: ai-agent-engineering
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - Lost in the Middle แก้ยังไง
   - Context Pollution
   - Agentic RAG vs Traditional RAG
   - Memory Page In Page Out
-tags: [ai, agent-engineering, context, rag, memory, how-to]
-type: how-to
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, context, rag, memory, how-to]
 ---
 
 # จัด Context Window, ตั้งค่า Agentic RAG และออกแบบ Memory
@@ -53,4 +55,4 @@ status: published
 ## ลึกกว่านี้
 
 - [[Agent-Foundation-Context-RAG-Memory|Model, Context, RAG และ Memory (Groups 1–4)]]
-- [[AI-Agent-Engineering/README|AI Agent Engineering Overview]]
+- [[AI-Agent-Engineering-Home|AI Agent Engineering Overview]]

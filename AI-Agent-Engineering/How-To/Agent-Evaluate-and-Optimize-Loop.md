@@ -1,13 +1,15 @@
 ---
 title: "How-To: วางระบบ Eval, คุม GCA Loop Budget และ Optimize ด้วย DSPy"
+topic: ai-agent-engineering
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - Trajectory Evaluation
   - GCA maxIterations Loop Budget
   - DSPy SIMBA GEPA Overfitting
   - LLM-as-a-Judge Regression
-tags: [ai, agent-engineering, evaluation, gca, dspy, how-to]
-type: how-to
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, evaluation, gca, dspy, how-to]
 ---
 
 # วางระบบ Eval, คุม GCA Loop Budget และ Optimize ด้วย DSPy

@@ -1,13 +1,15 @@
 ---
 title: "How-To: สร้างด่านตรวจคำสั่ง AI Agent (Agent Guard)"
+topic: jev
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - agent guardrail
   - action firewall
   - allow confirm block
   - policy waterfall
 tags: [jev, how-to, agent, security]
-type: how-to
-status: published
 ---
 
 # สร้างด่านตรวจคำสั่ง AI Agent (`Allow / Confirm / Block`)

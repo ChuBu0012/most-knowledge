@@ -1,18 +1,20 @@
 ---
-title: "Skills, Tools, MCP, Planning และ Verification (Groups 5–7)"
+title: Skills, Tools, MCP, Planning และ Verification (Groups 5–7)
+topic: ai-agent-engineering
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - Skill vs Tool
   - Progressive Disclosure MCP
   - ReAct Plan-and-Execute LATS
   - PRM Reflexion Verification
-tags: [ai, agent-engineering, concept, tools, mcp, planning, verification]
-type: concept
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, concept, tools, mcp, planning, verification]
 ---
 
 # Skills, Tools, MCP, Planning และ Verification (Groups 5–7)
 
-ส่วนที่ทำให้ AI Agent ลงมือทำงานจริง จัดลำดับงานหลายขั้นตอน และตรวจสอบความถูกต้องระหว่างทางได้ → กลับไปที่ [[AI-Agent-Engineering/README|AI Agent Engineering Overview]]
+ส่วนที่ทำให้ AI Agent ลงมือทำงานจริง จัดลำดับงานหลายขั้นตอน และตรวจสอบความถูกต้องระหว่างทางได้ → กลับไปที่ [[AI-Agent-Engineering-Home|AI Agent Engineering Overview]]
 
 ---
 

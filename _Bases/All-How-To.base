@@ -1,0 +1,33 @@
+filters:
+  and:
+    - type == "how-to"
+properties:
+  note.title:
+    displayName: Title
+  note.topic:
+    displayName: Topic
+  note.aliases:
+    displayName: Keywords / Aliases
+  note.updated:
+    displayName: Updated
+  note.status:
+    displayName: Status
+views:
+  - type: table
+    name: By Topic
+    groupBy:
+      property: topic
+      direction: ASC
+    order:
+      - file.name
+      - title
+      - aliases
+      - updated
+  - type: table
+    name: All How-To (Flat)
+    order:
+      - file.name
+      - topic
+      - title
+      - status
+      - updated

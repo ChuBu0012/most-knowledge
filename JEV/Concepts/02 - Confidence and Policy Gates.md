@@ -1,12 +1,14 @@
 ---
-title: "02 - Confidence and Policy Gates"
+title: 02 - Confidence and Policy Gates
+topic: jev
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - confidence vs probabilities
   - policy waterfall
   - threshold routing
 tags: [jev, concept, confidence, security]
-type: concept
-status: published
 ---
 
 # 02 - Confidence vs Probabilities และ Policy Gates

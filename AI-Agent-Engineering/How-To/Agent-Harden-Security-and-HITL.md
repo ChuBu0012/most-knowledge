@@ -1,13 +1,15 @@
 ---
 title: "How-To: วาง Guardrails, Least Privilege และระบบ HITL Escalation"
+topic: ai-agent-engineering
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - Agentic Security OWASP
   - Indirect Prompt Injection ป้องกัน
   - Context Packet HITL
   - Tool Least Privilege Sandbox
-tags: [ai, agent-engineering, security, hitl, guardrails, how-to]
-type: how-to
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, security, hitl, guardrails, how-to]
 ---
 
 # วาง Guardrails, Least Privilege และระบบ HITL Escalation

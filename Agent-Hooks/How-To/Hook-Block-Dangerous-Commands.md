@@ -1,12 +1,14 @@
 ---
 title: "How-To: สร้าง Hook บล็อกคำสั่งอันตราย (rm -rf)"
+topic: agent-hooks
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - agent hook block rm -rf
   - pretooluse hook example
   - ป้องกันคำสั่งอันตรายด้วย hook
 tags: [ai, agent-hooks, how-to, security]
-type: how-to
-status: published
 ---
 
 # สร้าง Hook บล็อกคำสั่งอันตราย (`rm -rf`)
@@ -107,4 +109,4 @@ echo '{"toolCall":{"name":"run_command","args":{"CommandLine":"rm -rf /tmp/test"
 
 ## ลึกกว่านี้
 
-[[Agent Hooks]] · [[Antigravity-Agent-Hooks]] · [[Claude-Agent-Hooks]] · [[Codex-Agent-Hooks]]
+[[Agent-Hooks-Home|Agent Hooks]] · [[Antigravity-Agent-Hooks]] · [[Claude-Agent-Hooks]] · [[Codex-Agent-Hooks]]

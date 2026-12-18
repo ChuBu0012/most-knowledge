@@ -1,12 +1,14 @@
 ---
 title: "How-To: ทำ Browser Automation ด้วย Playwright + JEV"
+topic: jev
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - jev browser pilot
   - playwright dom candidates
   - human handoff browser
 tags: [jev, how-to, playwright, browser]
-type: how-to
-status: published
 ---
 
 # ทำ Browser Automation ด้วย Playwright + JEV

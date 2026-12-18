@@ -1,13 +1,15 @@
 ---
 title: "How-To: หาพิกัดวัตถุในรูปภาพด้วย image() และ box()"
+topic: jev
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - jev box primitive
   - TypeSafe-Danger-Zone-Images
   - jev-preview
   - หาตำแหน่งในรูปภาพ
 tags: [jev, how-to, vision, box]
-type: how-to
-status: published
 ---
 
 # หาพิกัดวัตถุในรูปภาพด้วย `image()` และ `box()`

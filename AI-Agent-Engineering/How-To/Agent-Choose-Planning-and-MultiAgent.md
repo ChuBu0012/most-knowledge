@@ -1,13 +1,15 @@
 ---
 title: "How-To: เลือก Planning Strategy และตัดสินใจใช้ Single vs Multi-Agent"
+topic: ai-agent-engineering
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - เลือก ReAct หรือ Plan-and-Execute
   - เมื่อไรใช้ Multi-Agent
   - Progressive Disclosure Skills MCP
   - Handoff Failure
-tags: [ai, agent-engineering, planning, multi-agent, tools, how-to]
-type: how-to
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, planning, multi-agent, tools, how-to]
 ---
 
 # เลือก Planning Strategy และตัดสินใจใช้ Single vs Multi-Agent

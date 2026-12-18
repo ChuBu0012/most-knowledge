@@ -1,12 +1,16 @@
 ---
 title: "JEV SDK Cheatsheet (@typesafe-ai/sdk)"
+topic: jev
+type: reference
+status: published
+updated: 2026-12-18
 aliases:
   - jev cheatsheet
   - typesafe sdk syntax
   - choice score noul box syntax
+  - "@typesafe-ai/sdk"
+  - jev syntax
 tags: [jev, typesafe-ai, cheatsheet, typescript]
-type: reference
-status: published
 ---
 
 # JEV SDK Cheatsheet (`@typesafe-ai/sdk`)
@@ -66,4 +70,4 @@ const { answers } = await visionClient.systemOne({
 
 - [[01 - Four Primitives]]
 - [[02 - Confidence and Policy Gates]]
-- [[JEV/README|JEV Knowledge Home]]
+- [[JEV-Home|JEV Knowledge Home]]

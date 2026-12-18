@@ -1,13 +1,15 @@
 ---
 title: "How-To: สร้าง Pipeline คัดกรองและให้คะแนนหลายมิติ"
+topic: jev
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - composite scoring
   - speculative fan-out
   - companion noul
   - screen with noul
 tags: [jev, how-to, patterns, scoring]
-type: how-to
-status: published
 ---
 
 # สร้าง Pipeline คัดกรองและให้คะแนนหลายมิติ

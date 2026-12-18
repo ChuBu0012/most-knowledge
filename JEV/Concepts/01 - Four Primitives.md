@@ -1,12 +1,14 @@
 ---
-title: "01 - Four Primitives"
+title: 01 - Four Primitives
+topic: jev
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - choice score noul box
   - parallel evaluation
   - atomic questions
 tags: [jev, concept, primitives]
-type: concept
-status: published
 ---
 
 # 01 - Four Primitives & Parallel Evaluation

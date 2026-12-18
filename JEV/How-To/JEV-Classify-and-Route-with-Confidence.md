@@ -1,13 +1,15 @@
 ---
 title: "How-To: คัดแยกข้อมูลและส่งต่อตาม Confidence"
+topic: jev
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - jev classify
   - confidence routing
   - choice score noul threshold
   - แยกเคสก้ำกึ่งให้คนตรวจ
 tags: [jev, how-to, routing, confidence]
-type: how-to
-status: published
 ---
 
 # คัดแยกข้อมูลและส่งต่อตาม Confidence

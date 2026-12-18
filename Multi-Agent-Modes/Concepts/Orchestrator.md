@@ -1,13 +1,17 @@
 ---
 title: Orchestrator
-tags: [ai, multi-agent, orchestrator, workflow]
+topic: multi-agent-modes
 type: concept
 status: published
+updated: 2026-12-18
+aliases:
+  - orchestrator
+tags: [multi-agent-modes, ai, multi-agent, orchestrator, workflow]
 ---
 
 # Orchestrator
 
-> กลับไปหน้าหลัก: [[Multi-Agent Modes]]
+> กลับไปหน้าหลัก: [[Multi-Agent-Modes-Home|Multi-Agent Modes]]
 
 **Orchestrator** คือรูปแบบ Multi-Agent ที่เรากำหนดลำดับการทำงาน (Control Flow) ด้วยโค้ดหรือสคริปต์อย่างชัดเจน แล้วสั่งเรียก Agent ย่อยหลายตัวในรูปแบบ **Fan-out / Parallel** หรือ **Staged Pipeline**
 

@@ -1,13 +1,17 @@
 ---
 title: Teamwork
-tags: [ai, multi-agent, teamwork, orchestrator, gate-verification]
+topic: multi-agent-modes
 type: concept
 status: published
+updated: 2026-12-18
+aliases:
+  - teamwork
+tags: [multi-agent-modes, ai, multi-agent, teamwork, orchestrator, gate-verification]
 ---
 
 # Teamwork (`/teamwork`)
 
-> กลับไปหน้าหลัก: [[Multi-Agent Modes]] · ดูตัวอย่างจริง: [[Teamwork-URL-Shortener]]
+> กลับไปหน้าหลัก: [[Multi-Agent-Modes-Home|Multi-Agent Modes]] · ดูตัวอย่างจริง: [[Teamwork-URL-Shortener]]
 
 **Teamwork** (`/teamwork`) คือโหมด Multi-Agent แบบ **Autonomous End-to-End Team** ที่ระบบจัดทีมงานให้ครบวงจรตั้งแต่การสัมภาษณ์เก็บความต้องการ, ร่างสเปก, แยกทีมพัฒนา/เขียนเทสต์, ไปจนถึงด่านตรวจสอบคุณภาพและความปลอดภัยอัตโนมัติ (Gate 1 & Gate 2)
 

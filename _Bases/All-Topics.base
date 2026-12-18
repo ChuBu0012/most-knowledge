@@ -1,0 +1,33 @@
+properties:
+  note.title:
+    displayName: Title
+  note.topic:
+    displayName: Topic
+  note.status:
+    displayName: Status
+  note.updated:
+    displayName: Updated
+views:
+  - type: table
+    name: Topic Hubs
+    filters:
+      and:
+        - type == "hub"
+        - file.name != "START-HERE"
+    order:
+      - file.name
+      - topic
+      - title
+      - status
+      - updated
+  - type: table
+    name: Cheatsheets & References
+    filters:
+      or:
+        - type == "reference"
+        - type == "cheatsheet"
+    order:
+      - file.name
+      - topic
+      - title
+      - updated

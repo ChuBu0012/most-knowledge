@@ -1,17 +1,19 @@
 ---
-title: "Agentic Security และ Prompt Optimization (Groups 13–14 Extension)"
+title: Agentic Security และ Prompt Optimization (Groups 13–14 Extension)
+topic: ai-agent-engineering
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - OWASP Agentic Top 10
   - Indirect Prompt Injection
   - DSPy Signatures SIMBA GEPA
-tags: [ai, agent-engineering, concept, security, dspy, extension]
-type: concept
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, concept, security, dspy, extension]
 ---
 
 # Agentic Security และ Prompt Optimization (Groups 13–14)
 
-เนื้อหาส่วนเสริม (Extension Track) ที่ต่อยอดจากหลักสูตรหลัก 12 บท เพื่อปิดช่องโหว่ด้านความปลอดภัยใน Production และเปลี่ยนการปรับ Prompt ให้วัดผลได้เชิงโปรแกรม → กลับไปที่ [[AI-Agent-Engineering/README|AI Agent Engineering Overview]]
+เนื้อหาส่วนเสริม (Extension Track) ที่ต่อยอดจากหลักสูตรหลัก 12 บท เพื่อปิดช่องโหว่ด้านความปลอดภัยใน Production และเปลี่ยนการปรับ Prompt ให้วัดผลได้เชิงโปรแกรม → กลับไปที่ [[AI-Agent-Engineering-Home|AI Agent Engineering Overview]]
 
 ---
 

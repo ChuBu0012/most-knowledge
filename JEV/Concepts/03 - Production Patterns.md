@@ -1,13 +1,15 @@
 ---
-title: "03 - Production Patterns"
+title: 03 - Production Patterns
+topic: jev
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - speculative fan-out
   - screen with noul
   - companion noul
   - composite scoring
 tags: [jev, concept, patterns]
-type: concept
-status: published
 ---
 
 # 03 - Production Patterns
@@ -31,4 +33,4 @@ status: published
 ## ใช้งานจริง
 
 - สร้าง Pipeline คัดกรองและให้คะแนนหลายมิติ → [[JEV-Composite-Scoring-Pipeline]]
-- กลับไปหน้าหลัก → [[JEV/README|JEV Knowledge Home]]
+- กลับไปหน้าหลัก → [[JEV-Home|JEV Knowledge Home]]

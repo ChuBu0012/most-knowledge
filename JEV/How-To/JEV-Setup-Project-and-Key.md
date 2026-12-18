@@ -1,13 +1,15 @@
 ---
 title: "How-To: ตั้งค่าโปรเจกต์ JEV, API Key และรันครั้งแรก"
+topic: jev
+type: how-to
+status: published
+updated: 2026-12-18
 aliases:
   - ติดตั้ง jev
   - setup typesafe sdk
   - TYPESAFE_API_KEY
   - GROQ_API_KEY playground
 tags: [jev, how-to, setup, typescript]
-type: how-to
-status: published
 ---
 
 # ตั้งค่าโปรเจกต์ JEV, API Key และรันครั้งแรก

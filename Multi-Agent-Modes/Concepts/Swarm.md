@@ -1,13 +1,17 @@
 ---
 title: Swarm
-tags: [ai, multi-agent, swarm, message-board]
+topic: multi-agent-modes
 type: concept
 status: published
+updated: 2026-12-18
+aliases:
+  - swarm
+tags: [multi-agent-modes, ai, multi-agent, swarm, message-board]
 ---
 
 # Swarm (`/swarm`)
 
-> กลับไปหน้าหลัก: [[Multi-Agent Modes]] · ดูตัวอย่างจริง: [[Swarm-URL-Shortener]]
+> กลับไปหน้าหลัก: [[Multi-Agent-Modes-Home|Multi-Agent Modes]] · ดูตัวอย่างจริง: [[Swarm-URL-Shortener]]
 
 **Swarm** คือทีม Agent ที่ทำงานขนานกันโดยสื่อสารผ่าน **กระดานข้อความกลาง (Shared Message Board)** มี **Coordinator** ดูแลภาพรวม ส่วน **Workers** สามารถคุยข้ามกันเพื่อตกลง interface หรือส่งต่องานได้โดยตรง
 

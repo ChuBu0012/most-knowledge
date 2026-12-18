@@ -1,18 +1,20 @@
 ---
-title: "Multi-Agent, HITL, Eval, Production และ GCA (Groups 8–12)"
+title: Multi-Agent, HITL, Eval, Production และ GCA (Groups 8–12)
+topic: ai-agent-engineering
+type: concept
+status: published
+updated: 2026-12-18
 aliases:
   - Single vs Multi-Agent
   - HITL Escalation Contract
   - LLM-as-a-Judge Trajectory Eval
   - General Cognitive Architecture
-tags: [ai, agent-engineering, concept, multi-agent, hitl, evaluation, production, gca]
-type: concept
-status: published
+tags: [ai-agent-engineering, ai, agent-engineering, concept, multi-agent, hitl, evaluation, production, gca]
 ---
 
 # Multi-Agent, HITL, Eval, Production และ GCA (Groups 8–12)
 
-การขยายระบบจาก Agent ตัวเดียวไปสู่สถาปัตยกรรม Production และการรวมทุกองค์ประกอบเป็น Loop เดียว → กลับไปที่ [[AI-Agent-Engineering/README|AI Agent Engineering Overview]]
+การขยายระบบจาก Agent ตัวเดียวไปสู่สถาปัตยกรรม Production และการรวมทุกองค์ประกอบเป็น Loop เดียว → กลับไปที่ [[AI-Agent-Engineering-Home|AI Agent Engineering Overview]]
 
 ---
 
