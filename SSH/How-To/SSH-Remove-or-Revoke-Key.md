@@ -3,7 +3,7 @@ title: "How-To: ถอน Key ออกจาก Server (เครื่อง�
 topic: ssh
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - ลบ public key
   - revoke ssh key
@@ -47,6 +47,10 @@ chmod 600 ~/.ssh/authorized_keys
 💻 จากเครื่องที่ถูกถอน ต้องได้ `Permission denied (publickey)`
 💻 จากเครื่องที่ยังใช้ ต้องเข้าได้ตามปกติ
 
+
+## ข้อควรระวัง / ถ้าไม่ได้
+
+- **อย่าลืมลบให้ครบทุก Server ที่เคยใส่ Key นั้นไว้:** หากเครื่องหายให้รีบถอน Key จาก GitHub และทุก Server พร้อมกัน และสร้าง Key คู่ใหม่ทันที
 ## ลึกกว่านี้
 
 - [[SSH-Knowledge-Gaps-and-Future-Labs]]: SSH Certificate ที่ไม่ต้องไล่ลบทีละ Server

@@ -26,6 +26,15 @@ tags: [ssh, networking, security, knowledge-base, index]
 
 ---
 
+## ⚡ เริ่มต้นใช้งานด่วน (How-To & Playbook)
+
+- **Playbook ข้ามหัวข้อ:** [[Playbook-Setup-Harden-Ubuntu-Server]] (`SSH` + `Linux` + `Git`) · **รวมคำสั่ง:** [[SSH-Command-Reference-and-Cheatsheet]]
+- **ตั้งค่า & Key:** [[SSH-Install-and-Enable-Server]] · [[SSH-Create-Key]] · [[SSH-Add-Public-Key-to-Server]] · [[SSH-Setup-Config-Alias]] · [[SSH-Disable-Password-Login]] · [[SSH-Remove-or-Revoke-Key]] · [[SSH-Use-Key-with-GitHub]]
+- **โอนไฟล์ & Tunnel:** [[SSH-Copy-Files]] · [[SSH-Tunnel-to-Remote-Service]]
+- **แก้ Error:** [[SSH-Fix-Permission-Denied-Publickey]] · [[SSH-Fix-Host-Key-Changed]]
+
+---
+
 ## 🗺️ แผนผังเส้นทางการเรียนรู้ (Learning Pathways & Routes)
 
 สูตรใช้งานจริงอยู่ในโฟลเดอร์ `How-To/` (รวมไว้ที่ [[START-HERE]])

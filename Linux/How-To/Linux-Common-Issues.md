@@ -3,7 +3,7 @@ title: Linux Common Issues
 topic: linux
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - Linux Common Issues
   - linux troubleshooting
@@ -13,6 +13,9 @@ tags: [linux, troubleshooting, sysadmin, ubuntu, how-to]
 ---
 
 # Linux Common Issues & Troubleshooting
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เป็นคู่มือไล่เช็กอาการยอดฮิตบน Linux/macOS (Permission denied, Command not found, Disk เต็ม, Port ชนกัน) เพื่อแก้ปัญหาหน้างานได้เร็ว
 
 คู่มือวิเคราะห์และแก้ไขปัญหาที่พบบ่อยในการบริหารจัดการ Linux Server
 

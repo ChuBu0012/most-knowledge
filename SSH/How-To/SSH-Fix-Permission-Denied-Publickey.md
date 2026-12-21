@@ -3,7 +3,7 @@ title: "How-To: แก้ Permission denied (publickey)"
 topic: ssh
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - permission denied publickey
   - ssh เข้าไม่ได้
@@ -97,6 +97,13 @@ sudo sshd -T | grep -Ei "pubkeyauthentication|authorizedkeysfile"
 
 ต้องได้ `pubkeyauthentication yes` และ `authorizedkeysfile .ssh/authorized_keys ...`
 
+
+## ตรวจว่าสำเร็จ
+
+```bash
+ssh -v lab
+# ควรเห็นบรรทัด: Authenticated to ... (using "publickey") และเข้า prompt ของ Server ได้
+```
 ## ลึกกว่านี้
 
 - [[SSH-Handshake-and-Authentication-Anatomy]]: อ่าน verbose log เป็น

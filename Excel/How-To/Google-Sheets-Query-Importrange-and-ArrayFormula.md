@@ -3,8 +3,11 @@ title: How-To: Google Sheets QUERY, IMPORTRANGE, ARRAYFORMULA & REGEX
 topic: excel
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
+  - สูตร query google sheets
+  - ดึงข้อมูลข้ามไฟล์ importrange
+  - arrayformula ทั้งคอลัมน์
   - query google sheets
   - importrange query
   - arrayformula google sheets

@@ -3,7 +3,7 @@ title: "How-To: กู้งานที่หาย (หลัง reset --hard 
 topic: git
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - กู้ commit
   - งานหาย git
@@ -14,6 +14,9 @@ tags: [git, how-to, recovery]
 ---
 
 # กู้งานที่หาย
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อเผลอ `git reset --hard`, ลบ Branch ผิด หรือทำ Commit หาย — ใช้ `git reflog` ดึงประวัติที่ Git ยังเก็บไว้กลับมา
 
 > ใช้ได้กับงานที่ **เคย Commit แล้ว** เท่านั้น (ไฟล์ที่ไม่เคย add/commit กู้ด้วย Git ไม่ได้)
 
@@ -46,6 +49,11 @@ git switch -c rescue 7c2a1b9
 git log --oneline -5
 ```
 
+
+## ข้อควรระวัง / ถ้าไม่ได้
+
+- **`reflog` เก็บเฉพาะสิ่งที่เคย Commit (หรือ Stash) ไว้แล้ว:** ไฟล์ที่ยังไม่เคย `git add`/`commit` จะกู้ผ่าน `reflog` ไม่ได้
+- **อย่ารอเกิน 30–90 วัน:** Git มี garbage collection ลบ dangling commits เก่าทิ้ง
 ## ลึกกว่านี้
 
 [[Git-Reflog]] · [[Git-References-and-HEAD]]

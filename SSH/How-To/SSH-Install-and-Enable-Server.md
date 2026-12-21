@@ -3,7 +3,7 @@ title: "How-To: ติดตั้งและเปิด SSH Server"
 topic: ssh
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - ติดตั้ง ssh server
   - เปิด ssh server
@@ -85,6 +85,10 @@ ssh chubu@192.168.64.8
 1. [[SSH-Add-Public-Key-to-Server]]
 2. [[SSH-Disable-Password-Login]]
 
+
+## ข้อควรระวัง / ถ้าไม่ได้
+
+- **ติดตั้งแล้วแต่เชื่อมจากเครื่องอื่นไม่ได้:** ตรวจ Firewall (`sudo ufw status`) ว่าอนุญาตพอร์ต `22/tcp` แล้ว (`sudo ufw allow ssh`) และตรวจว่าเครื่องอยู่ในวงเครือข่ายเดียวกัน
 ## ลึกกว่านี้
 
 - [[SSH-Architecture-and-Fundamentals]]

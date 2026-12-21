@@ -3,7 +3,7 @@ title: "How-To: เปลี่ยนชื่อเครื่อง (hostname
 topic: linux
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - เปลี่ยน hostname
   - set hostname
@@ -13,6 +13,9 @@ tags: [linux, how-to, system]
 ---
 
 # เปลี่ยนชื่อเครื่อง
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อต้องการเปลี่ยนชื่อเครื่อง Ubuntu Server หรือ macOS เพื่อให้แยกออกทันทีเวลาเปิดหลายหน้าต่าง Terminal / SSH
 
 ## Linux (Ubuntu / Debian / Fedora)
 

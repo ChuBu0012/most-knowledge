@@ -3,7 +3,7 @@ title: "How-To: ใช้ SSH Key กับ GitHub"
 topic: ssh
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - ssh github
   - github ssh key
@@ -58,6 +58,17 @@ git remote set-url origin git@github.com:<user>/<repo>.git
 git push
 ```
 
+
+## ตรวจว่าสำเร็จ
+
+```bash
+ssh -T git@github.com
+# ควรขึ้น: Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+## ข้อควรระวัง / ถ้าไม่ได้
+
+- **ขึ้น `Permission denied (publickey)` ทั้งที่เพิ่ม Key ใน GitHub แล้ว:** ตรวจว่า `ssh-add -l` มี Key โหลดอยู่ และ URL ของ repo เป็น `git@github.com:...` (ไม่ใช่ `https://`)
 ## ลึกกว่านี้
 
 - [[Remote-Repository]]: Remote URL แบบต่างๆ

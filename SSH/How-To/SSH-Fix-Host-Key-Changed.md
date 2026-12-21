@@ -3,8 +3,11 @@ title: "How-To: แก้ REMOTE HOST IDENTIFICATION HAS CHANGED"
 topic: ssh
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
+  - แก้ host key changed
+  - ssh เตือน man-in-the-middle
+  - ลบ known_hosts
   - host key changed
   - known_hosts
   - remote host identification has changed

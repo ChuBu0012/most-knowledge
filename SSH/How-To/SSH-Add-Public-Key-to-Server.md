@@ -3,7 +3,7 @@ title: "How-To: เพิ่ม Public Key ให้ Server (Login ไม่ต�
 topic: ssh
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - เพิ่ม public key
   - ใส่ public key ใน server
@@ -15,6 +15,9 @@ tags: [ssh, how-to, authorized-keys]
 ---
 
 # เพิ่ม Public Key ให้ Server
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อต้องการวาง Public Key (`id_ed25519.pub`) ไว้บน Ubuntu Server เพื่อให้ `ssh` เข้าเครื่องได้ทันทีโดยไม่ต้องพิมพ์ Password ทุกครั้ง
 
 ตัวอย่าง: User `chubu` · Server `192.168.64.8` · Key `~/.ssh/id_ed25519`, แทนด้วยของตัวเอง
 ยังไม่มี Key (`ls ~/.ssh/*.pub` ไม่เจอ) → [[SSH-Create-Key]]
@@ -74,6 +77,10 @@ ssh -o PasswordAuthentication=no chubu@192.168.64.8 'echo KEY OK'
 
 [[SSH-Setup-Config-Alias]] (พิมพ์แค่ `ssh lab`) · [[SSH-Disable-Password-Login]] (ปิด Password)
 
+
+## ข้อควรระวัง / ถ้าไม่ได้
+
+- **ใส่ Key แล้วแต่ยังถาม Password หรือขึ้น `Permission denied (publickey)`:** มักเกิดจาก permission ของ `~/.ssh` (ต้อง `700`) หรือ `authorized_keys` (ต้อง `600`) → ดู [[SSH-Fix-Permission-Denied-Publickey]]
 ## ลึกกว่านี้ (ทำงานยังไง)
 
 [[SSH-Handshake-and-Authentication-Anatomy]] · [[Asymmetric-Cryptography-and-Key-Generation]]

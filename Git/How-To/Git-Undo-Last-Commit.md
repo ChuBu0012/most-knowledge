@@ -3,7 +3,7 @@ title: "How-To: ย้อน / แก้ Commit ล่าสุด"
 topic: git
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - undo commit
   - ย้อน commit
@@ -14,6 +14,9 @@ tags: [git, how-to, undo]
 ---
 
 # ย้อน / แก้ Commit ล่าสุด
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อเพิ่ง Commit เสร็จแล้วอยากแก้ข้อความ, ลืม `git add` บางไฟล์, หรืออยากย้อน Commit ล่าสุดออก (เลือกคำสั่งตามว่า Push ไปแล้วหรือยัง)
 
 เลือกตามสถานการณ์:
 

@@ -3,8 +3,11 @@ title: How-To: Power Query Unpivot, GROUPBY, LAMBDA & Goal Seek
 topic: excel
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
+  - รวมไฟล์ power query
+  - unpivot excel
+  - สูตร groupby lambda
   - unpivot power query
   - groupby excel
   - lambda scan excel

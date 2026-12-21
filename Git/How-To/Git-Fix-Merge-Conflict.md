@@ -3,7 +3,7 @@ title: "How-To: แก้ Merge Conflict"
 topic: git
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - conflict
   - merge conflict
@@ -13,6 +13,9 @@ tags: [git, how-to, conflict]
 ---
 
 # แก้ Merge Conflict
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อ `git merge`, `git pull` หรือ `git rebase` หยุดกลางคันพร้อมข้อความ `CONFLICT (content)` เพราะสองฝั่งแก้โค้ดบรรทัดเดียวกัน
 
 ## 1. ดูว่าไฟล์ไหนชน
 

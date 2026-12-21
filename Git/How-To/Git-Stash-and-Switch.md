@@ -3,7 +3,7 @@ title: "How-To: พักงานไว้ก่อนแล้วสลับ 
 topic: git
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - stash
   - สลับ branch ไม่ได้
@@ -31,6 +31,13 @@ git stash pop                              # เอางานกลับม�
 
 ทางเลือก: ทำงานสอง branch พร้อมกันโดยไม่ต้อง stash → [[Worktree-Commands]]
 
+
+## ตรวจว่าสำเร็จ
+
+```bash
+git stash list   # ตรวจว่างานที่พักไว้ถูกนำกลับมาแล้ว (รายการหายไปถ้าใช้ pop)
+git status       # ตรวจไฟล์ที่กลับมาใน Working Tree
+```
 ## ลึกกว่านี้
 
 [[Daily-Git-Commands]]

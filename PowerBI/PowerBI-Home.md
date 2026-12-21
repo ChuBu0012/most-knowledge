@@ -15,7 +15,7 @@ tags: [powerbi, dax, power-query, data-visualization, knowledge-base, index]
 
 # Power BI: แผนที่ความรู้ (INT502 / INT520)
 
-> กลับหน้าแผนที่รวม → [[START-HERE]] · ค้นสูตรเร็ว (DAX & Power Query M) → [[PowerBI-DAX-and-M-Cheatsheet]]
+> กลับหน้าแผนที่รวม → [[START-HERE]] · ค้นสูตรเร็ว (DAX & Power Query M) → [[PowerBI-DAX-and-M-Cheatsheet]] · เตรียมไฟล์ต้นทางใน Excel → [[Excel-Home]]
 > ไฟล์โปรเจกต์เว็บทบทวน Interactive: `~/Desktop/PowerBI/learning-web/` (`npm run dev`)
 
 ## ⚡ เริ่มต้นใช้งานด่วน (How-To)

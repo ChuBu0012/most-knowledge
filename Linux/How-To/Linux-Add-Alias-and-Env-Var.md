@@ -3,7 +3,7 @@ title: "How-To: ตั้ง alias / ตัวแปรให้ถาวร (�
 topic: linux
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - ตั้ง alias
   - alias ถาวร
@@ -15,6 +15,9 @@ tags: [linux, how-to, shell]
 ---
 
 # ตั้ง alias / ตัวแปรให้ถาวร
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อต้องการตั้งคำสั่งลัด (`alias`) หรือตัวแปรสภาพแวดล้อม (`export VAR=...`) ให้คงอยู่ถาวรทุกครั้งที่เปิด Terminal (รองรับทั้ง macOS `zsh` และ Ubuntu `bash`)
 
 ## 1. ใช้ shell อะไรอยู่
 

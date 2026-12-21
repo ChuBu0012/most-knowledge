@@ -7,31 +7,32 @@ properties:
     displayName: Status
   note.updated:
     displayName: Updated
+
 views:
   - type: table
-    name: Needs Review / Draft
-    filters:
-      or:
-        - status == "needs-review"
-        - status == "draft"
-        - status == "outdated"
-    order:
-      - file.name
-      - topic
-      - type
-      - status
-      - updated
-  - type: table
-    name: Legacy (Pending Migration)
+    name: "Inbox Pending"
     filters:
       and:
-        - file.ext == "md"
-        - file.name != "START-HERE"
-        - or:
-            - "!note.topic"
-            - "!note.updated"
+        - 'file.inFolder("_Inbox")'
+        - 'file.ext == "md"'
     order:
-      - file.folder
       - file.name
-      - type
-      - status
+      - note.title
+      - note.updated
+
+  - type: table
+    name: "Needs Review / Draft"
+    filters:
+      and:
+        - '!file.inFolder("_Templates")'
+        - '!file.inFolder("_Inbox")'
+        - or:
+            - 'status == "needs-review"'
+            - 'status == "draft"'
+            - 'status == "outdated"'
+    order:
+      - file.name
+      - note.topic
+      - note.type
+      - note.status
+      - note.updated

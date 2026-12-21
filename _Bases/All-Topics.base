@@ -7,27 +7,43 @@ properties:
     displayName: Status
   note.updated:
     displayName: Updated
+
 views:
   - type: table
-    name: Topic Hubs
+    name: "Topic Hubs"
     filters:
       and:
-        - type == "hub"
-        - file.name != "START-HERE"
+        - 'type == "hub"'
+        - 'file.name != "START-HERE"'
+        - '!file.inFolder("_Templates")'
     order:
       - file.name
-      - topic
-      - title
-      - status
-      - updated
+      - note.topic
+      - note.title
+      - note.status
+      - note.updated
+
   - type: table
-    name: Cheatsheets & References
+    name: "Playbooks"
     filters:
-      or:
-        - type == "reference"
-        - type == "cheatsheet"
+      and:
+        - 'type == "playbook"'
+        - '!file.inFolder("_Templates")'
     order:
       - file.name
-      - topic
-      - title
-      - updated
+      - note.title
+      - note.updated
+
+  - type: table
+    name: "Cheatsheets & References"
+    filters:
+      and:
+        - '!file.inFolder("_Templates")'
+        - or:
+            - 'type == "reference"'
+            - 'type == "cheatsheet"'
+    order:
+      - file.name
+      - note.topic
+      - note.title
+      - note.updated

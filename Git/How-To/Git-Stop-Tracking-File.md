@@ -3,7 +3,7 @@ title: "How-To: เอาไฟล์ที่ commit ไปแล้วออ�
 topic: git
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - gitignore ไม่ทำงาน
   - untrack file
@@ -14,6 +14,9 @@ tags: [git, how-to, gitignore, security]
 ---
 
 # เอาไฟล์ที่ Commit ไปแล้วออกจาก Git
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อใส่ไฟล์ลง `.gitignore` แล้วแต่ Git ยัง track อยู่ (เพราะเคย commit ไปก่อนหน้า) หรือเผลอ commit ไฟล์ลับอย่าง `.env`
 
 > `.gitignore` มีผลกับไฟล์ที่ **ยังไม่เคยถูก track** เท่านั้น ไฟล์ที่ commit ไปแล้วต้องเอาออกเอง
 
@@ -44,6 +47,10 @@ git ls-files | grep -E "\.env|node_modules"   # ต้องไม่เจอ
 git check-ignore -v .env                       # ต้องบอกว่าถูก ignore โดยบรรทัดไหน
 ```
 
+
+## ข้อควรระวัง / ถ้าไม่ได้
+
+- **ถ้า Push `.env` หรือ API Key ขึ้น GitHub ไปแล้ว:** การ `git rm --cached` อย่างเดียว **ไม่ลบประวัติเก่า** — ต้อง **Rotate / ยกเลิก Key นั้นทันที**
 ## ลึกกว่านี้
 
 [[Gitignore]]

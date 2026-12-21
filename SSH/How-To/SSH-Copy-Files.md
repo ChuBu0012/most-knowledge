@@ -3,7 +3,7 @@ title: "How-To: ส่ง / ดึงไฟล์กับ Server"
 topic: ssh
 type: how-to
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 aliases:
   - scp
   - rsync
@@ -14,6 +14,9 @@ tags: [ssh, how-to, file-transfer]
 ---
 
 # ส่ง / ดึงไฟล์กับ Server
+
+> [!summary] ใช้เมื่อไร / คืออะไร
+> ใช้เมื่อต้องการส่งไฟล์หรือโฟลเดอร์ไปมาระหว่างเครื่องเรา (macOS) กับ Ubuntu Server อย่างปลอดภัยผ่าน `scp` หรือ `rsync`
 
 > **จำง่าย:** `scp <ต้นทาง> <ปลายทาง>`, ฝั่งที่มี `server:` คือฝั่ง Server
 
@@ -53,6 +56,13 @@ scp -P 2222 ./file chubu@192.168.64.8:/tmp/     # scp ใช้ -P ตัวใ�
 rsync -avzP -e "ssh -p 2222" ./dir/ chubu@192.168.64.8:/tmp/dir/
 ```
 
+
+## ตรวจว่าสำเร็จ
+
+```bash
+ssh lab "ls -lh /path/to/destination"
+# ตรวจขนาดและชื่อไฟล์ปลายทางบน Server ว่าตรงกับต้นทาง
+```
 ## ลึกกว่านี้
 
 - [[SSH-SCP-File-Transfer]] · [[SSH-SFTP-File-Transfer]]
