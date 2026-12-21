@@ -56,6 +56,11 @@ flowchart LR
 - [[Linux-Check-System-Info]] · [[Linux-Change-Hostname]]
 - [[Linux-Check-Shell-Type]] · [[Linux-Add-Alias-and-Env-Var]] · [[Linux-Add-to-PATH]]
 - [[Linux-Fix-Command-Not-Found-in-Script]]
+- [[Linux-Manage-Processes-and-Signals]] · [[Linux-Troubleshoot-Slow-Server]]
+
+## Process, Memory & Signals
+
+- [[Linux-Process-Memory-and-Signals]]: Process vs Thread, States (`R/S/D/T/Z`), VSZ/RSS, Swap, I/O Redirection, Signals และ Zombie Process
 
 ## เกี่ยวข้อง
 
